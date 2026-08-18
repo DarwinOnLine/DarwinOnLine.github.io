@@ -17,7 +17,7 @@
   <img class="cv-photo" src="assets/images/cv/photo.webp" alt="Matthieu Poignant" width="512" height="512" />
   <div class="cv-identity">
     <h1>Matthieu Poignant</h1>
-    <p class="cv-title">Développeur Full Stack Senior · SaaS &amp; Agents IA</p>
+    <p class="cv-title">Développeur Senior IA &amp; Architecte des Fondations Techniques</p>
     <p class="cv-subtitle">Du code à l'orchestration d'IA · conseil &amp; acculturation</p>
     <p class="cv-availability status-employed">En poste actuellement</p>
     <p class="cv-location"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Clermont-Ferrand</p>
@@ -54,6 +54,18 @@ IA cloud et locale/souveraine (Ollama), acculturation, montée en compétence. C
 ans d'architecture qui me permettent de juger ce que l'IA génère, et de repérer quand elle se trompe.
 
 ## Expérience
+
+### Développeur Senior IA & Architecte des Fondations Techniques · Behigh <span class="cv-period">depuis août 2026</span>
+
+Développement SaaS mené avec des agents IA. Mon quotidien n'est plus de produire du code mais
+d'**orchestrer** : cadrer, découper, arbitrer, vérifier.
+
+- Orchestration de sessions de développement IA en parallèle&nbsp;: isolation du travail par session, arbitrages rapides, continuité d'une session à l'autre
+- Conception et maintenance du workflow de développement assisté par IA&nbsp;: de la spécification à la demande de fusion, revues de code et de sécurité intégrées au processus
+- Industrialisation de la qualité&nbsp;: builds mutualisés avant intégration, crochets git et Claude Code, vérifications de cohérence automatisées en CI
+- Documentation comme source de vérité&nbsp;: cadrage, PRD, décisions tracées, documents d'avancement générés depuis le dépôt
+- Suivi du développement et validation fonctionnelle
+- Outillage d'équipe (agents de revue, skills, hooks) versionné et distribué
 
 ### Développeur full stack senior · Highlight <span class="cv-period">février 2018 - juillet 2026</span>
 
