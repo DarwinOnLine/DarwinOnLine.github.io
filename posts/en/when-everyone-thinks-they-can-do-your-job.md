@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/how-to-draw-an-owl.webp"
-  alt="How to draw an owl: Step 1, draw some circles. Step 2, draw the rest of the fucking owl." style="max-width: 100%;" loading="eager" />
+  alt="How to draw an owl: Step 1, draw some circles. Step 2, draw the rest of the fucking owl." width="530" height="453" style="max-width: 100%;" loading="eager" />
   <figcaption>
     Step 1: use the tool. Step 2: do everything else (what the tool can't do).<br>
     ... It's a loose translation.
@@ -44,7 +44,7 @@ film, getting a good shot no longer required hours in a darkroom.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/anyone-can-cook.webp"
-  alt="Gusteau in Ratatouille: Anyone can cook!" style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Gusteau in Ratatouille: Anyone can cook!" width="735" height="1008" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>"Anyone can cook!" — Gusteau. Spoiler: the real moral of the film is that no, they can't.</figcaption>
 </figure>
 
@@ -76,7 +76,7 @@ It's an ego sting. Unpleasant, but healthy. And if you set aside your ego for tw
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/two-buttons.webp"
-  alt="Two Buttons meme: a man sweating, choosing between 'Protect my ego' and 'Actually learn something'" style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Two Buttons meme: a man sweating, choosing between 'Protect my ego' and 'Actually learn something'" width="488" height="739" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>Spoiler: the right button has almost never been pressed.</figcaption>
 </figure>
 
@@ -101,7 +101,7 @@ AI generates a stunning image, you don't see all the decisions an artist makes t
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/behind-the-scene.webp"
-  alt="Behind the scenes of The Matrix: technicians in green suits holding the actors, invisible on screen" style="max-width: 100%;" loading="lazy" />
+  alt="Behind the scenes of The Matrix: technicians in green suits holding the actors, invisible on screen" width="693" height="343" style="max-width: 100%;" loading="lazy" />
   <figcaption>Expertise is the green suit: essential to the result, invisible in the final product.</figcaption>
 </figure>
 
@@ -155,7 +155,7 @@ This isn't a debate. It's another wall. The wall of **belief**.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/npc.webp"
-  alt="NPC meme: 'The tool will improve' — 'Cool. Who fixes it when it breaks?' — NPC frowns" style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="NPC meme: 'The tool will improve' — 'Cool. Who fixes it when it breaks?' — NPC frowns" width="489" height="465" style="max-width: min(400px, 100%);" loading="lazy" />
   <figcaption>Pre-programmed response detected.</figcaption>
 </figure>
 
@@ -202,7 +202,7 @@ expertise, not because they failed, but because nobody recognises their success.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/skinner-out-of-touch.webp"
-  alt="Principal Skinner: Am I out of touch? No, it's the children who are wrong." style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Principal Skinner: Am I out of touch? No, it's the children who are wrong." width="484" height="696" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>The temptation is strong. But unlike Skinner, you're not sure of the answer.</figcaption>
 </figure>
 
@@ -258,7 +258,7 @@ drives just fine. Black ice is where the driver's expertise makes the difference
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/im-in-danger.webp"
-  alt="Ralph Wiggum on the bus: (chuckles) I'm in danger" style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Ralph Wiggum on the bus: (chuckles) I'm in danger" width="679" height="374" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>When you realise the GPS doesn't know the word "black ice".</figcaption>
 </figure>
 
@@ -309,6 +309,6 @@ What you do with it is up to you.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/improvise-adapt-overcome.webp"
-  alt="Bear Grylls: Improvise. Adapt. Overcome." style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="Bear Grylls: Improvise. Adapt. Overcome." width="800" height="450" style="max-width: min(400px, 100%);" loading="lazy" />
   <figcaption>But don't eat sea urchin eyes.</figcaption>
 </figure>

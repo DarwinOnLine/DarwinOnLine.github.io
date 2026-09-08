@@ -5,7 +5,7 @@ qu'il y a vraiment sous les paillettes.*
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/hero.webp"
-  alt="Pochette d'album parodique d'un boys band des années 2000 nommé SOLID : cinq jeunes hommes posent autour d'un gros caillou musclé, le tout en typographie chromée façon Y2K"
+  alt="Pochette d'album parodique d'un boys band des années 2000 nommé SOLID : cinq jeunes hommes posent autour d'un gros caillou musclé, le tout en typographie chromée façon Y2K" width="1024" height="1024"
   style="max-width: min(512px, 100%);" loading="eager" />
 <figcaption>Vous connaissez le <a href="https://festivalcailloucostaud.com/" target="_blank" rel="noopener">festival du Caillou Costaud</a> ?</figcaption>
 </figure>
@@ -58,7 +58,7 @@ tu cours après les morceaux. Tu voulais alléger le changement, tu l'as fait gr
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/gru-emiettage.webp"
-  alt="Mème du plan de Gru en quatre cases : découper chaque responsabilité dans sa classe, puis réaliser que la logique qui change ensemble finit éparpillée" style="max-width: 100%;" loading="lazy" />
+  alt="Mème du plan de Gru en quatre cases : découper chaque responsabilité dans sa classe, puis réaliser que la logique qui change ensemble finit éparpillée" width="700" height="449" style="max-width: 100%;" loading="lazy" />
 <figcaption>Le plan était parfait.</figcaption>
 </figure>
 
@@ -107,7 +107,7 @@ Les deux principes que les mêmes gens récitent dans la même phrase... et qui 
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/distracted-ocp.webp"
-  alt="Mème du petit ami distrait : un dev détourne le regard du besoin réel d'aujourd'hui pour reluquer les points d'extension du futur" style="max-width: 100%;" loading="lazy" />
+  alt="Mème du petit ami distrait : un dev détourne le regard du besoin réel d'aujourd'hui pour reluquer les points d'extension du futur" width="750" height="500" style="max-width: 100%;" loading="lazy" />
 <figcaption>YAGNI le regarde de travers.</figcaption>
 </figure>
 
@@ -206,7 +206,7 @@ function ouvreLeConcert(Chanteur $chanteur): void
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/one-job-playback.webp"
-  alt="Mème 'You had one job' : le membre playback avait une seule tâche, chanter en direct, et il lève une exception" style="max-width: 100%;" loading="lazy" />
+  alt="Mème 'You had one job' : le membre playback avait une seule tâche, chanter en direct, et il lève une exception" width="1024" height="1024" style="max-width: 100%;" loading="lazy" />
 <figcaption>La substituabilité a quitté le bâtiment.</figcaption>
 </figure>
 
@@ -266,7 +266,7 @@ y aura jamais qu'un seul détail au bout. Là t'as ajouté une couche d'indirect
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/trade-offer-dip.webp"
-  alt="Mème 'trade offer' : je reçois une interface, tu reçois une unique implémentation pour toujours" style="max-width: 100%;" loading="lazy" />
+  alt="Mème 'trade offer' : je reçois une interface, tu reçois une unique implémentation pour toujours" width="500" height="654" style="max-width: 100%;" loading="lazy" />
 <figcaption>L'inversion, sans l'inversion.</figcaption>
 </figure>
 
@@ -318,7 +318,7 @@ On t'a vendu cinq artistes, c'étaient deux paroliers de 1974 habillés à la mo
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/always-has-been-1974.webp"
-  alt="Mème des deux astronautes : « Attends, SOLID c'est juste du couplage et de la cohésion ? » — « Ça l'a toujours été »" style="max-width: 100%;" loading="lazy" />
+  alt="Mème des deux astronautes : « Attends, SOLID c'est juste du couplage et de la cohésion ? » — « Ça l'a toujours été »" width="889" height="500" style="max-width: 100%;" loading="lazy" />
 <figcaption>Deux paroliers. Cinq costumes.</figcaption>
 </figure>
 
@@ -349,7 +349,7 @@ Cinq voix qui donnent tout sur chaque morceau, mais si tu laisses faire, c'est d
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/ampli-onze.webp"
-  alt="Mème Spinal Tap : l'ampli qui monte jusqu'à onze, métaphore du dogme qui pousse chaque principe à fond" style="max-width: 100%;" loading="lazy" />
+  alt="Mème Spinal Tap : l'ampli qui monte jusqu'à onze, métaphore du dogme qui pousse chaque principe à fond" width="681" height="367" style="max-width: 100%;" loading="lazy" />
 <figcaption>Onze. Pourquoi pas dix ? Parce que onze, c'est un de plus.</figcaption>
 </figure>
 

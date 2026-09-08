@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/hero.webp"
-  alt="Is this a pigeon? meme: Is this mastery?" style="max-width: 100%;" loading="eager" />
+  alt="Is this a pigeon? meme: Is this mastery?" width="490" height="440" style="max-width: 100%;" loading="eager" />
 </figure>
 
 You've seen it before, that LinkedIn post, the one that basically says: I shipped my SaaS in a weekend thanks to Claude.
@@ -84,7 +84,7 @@ but that's not the point: others will talk about it too, but he'll have talked a
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/galaxy-brain.webp"
-  alt="Galaxy Brain" style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="Galaxy Brain" width="490" height="614" style="max-width: min(400px, 100%);" loading="lazy" />
 </figure>
 
 ### Act 2: The hidden economy of posture
@@ -116,7 +116,7 @@ and someone who asked three questions the day before.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/2-guys-on-a-bus.webp"
-  alt="Two guys on a bus" style="max-width: min(500px, 100%);" loading="lazy" />
+  alt="Two guys on a bus" width="490" height="434" style="max-width: min(500px, 100%);" loading="lazy" />
 </figure>
 
 ### Act 4: Is this only about devs?
@@ -233,7 +233,7 @@ At the office, he pretends to master what he's discovering. At home, he pretends
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/spiderman-pointing-spiderman.webp"
-  alt="Spider-Man pointing at Spider-Man" style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="Spider-Man pointing at Spider-Man" width="490" height="276" style="max-width: min(400px, 100%);" loading="lazy" />
 </figure>
 
 If I can talk about it, it's because I've made choices of my own. Not out of virtue, out of necessity. It doesn't put me

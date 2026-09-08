@@ -3,8 +3,8 @@
 *Ou comment « Écriture : Mémoires d'un métier » m'a rendu meilleur chasseur de bugs*
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/king-matrix.jpg"
-  alt="King dans la matrice" style="max-width: 100%;" loading="eager" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/king-matrix.webp"
+  alt="King dans la matrice" width="1020" height="560" style="max-width: 100%;" loading="eager" />
 </figure>
 
 Stephen King est un auteur important pour moi. Je l'ai découvert en 1<sup>ère</sup>S, en cours de français,
@@ -34,8 +34,8 @@ Le `printf("ici")`, le `puts("coucou")`, celui des enfers qu'on saupoudre partou
 comme si le terminal allait finir par craquer et avouer.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/pistolero-and-bugs.png"
-  alt="Roland Deschain face à la Tour Sombre entourée de bugs" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/pistolero-and-bugs.webp"
+  alt="Roland Deschain face à la Tour Sombre entourée de bugs" width="810" height="600" style="max-width: 100%;" loading="lazy" />
 <figcaption>Le dév, la Tour du code parfait, le debugging de seigneur.
 <br/>Roland Deschain, <em>La Tour Sombre</em></figcaption>
 </figure>
@@ -56,8 +56,8 @@ Cette factory de factories que vous avez pondue avec amour. Quand un bug se cach
 très humaine : il regarde ailleurs. « Le problème ne peut pas venir de là, c'est mon meilleur code. »
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/kill-your-darlings.jpg"
-    alt="Ben si." style="max-width: min(300px, 100%);" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/kill-your-darlings.webp"
+    alt="Ben si." width="1024" height="1024" style="max-width: min(300px, 100%);" loading="lazy" />
 </p>
 
 Le [biais de confirmation](https://fr.wikipedia.org/wiki/Biais_de_confirmation) est le pire ennemi du développeur en debug. Vous cherchez des preuves que votre code est innocent,
@@ -103,8 +103,8 @@ Expliquer le problème à quelqu'un d'autre, c'est souvent le résoudre. King le
 n'est pas un aveu de faiblesse, c'est le processus.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/dark-tower-door.jpg"
-  alt="Jake Chambers devant la porte" style="max-width: min(300px, 100%);" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/dark-tower-door.webp"
+  alt="Jake Chambers devant la porte" width="574" height="885" style="max-width: min(300px, 100%);" loading="lazy" />
 <figcaption>Parfois, la réponse est de l'autre côté de la porte.
 <br/>Jake Chambers, <em>La Tour Sombre</em></figcaption>
 </figure>
@@ -124,8 +124,8 @@ Mais le bug silencieux, celui qui ne lève aucune exception, qui ne fait crasher
 c'est votre Pennywise. Il est dans les égouts de votre codebase, et il attend.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/pennywise.png"
-  alt="Pennywise / Grippe-Sou — Ça" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/pennywise.webp"
+  alt="Pennywise / Grippe-Sou — Ça" width="500" height="296" style="max-width: 100%;" loading="lazy" />
 <figcaption>Saleté.
 <br/>Pennywise / Grippe-Sou, <em>Ça</em></figcaption>
 </figure>
@@ -157,8 +157,8 @@ vous avez le commit fautif. Ensuite, il ne reste qu'à comprendre *pourquoi* ce 
 
 <figure style="text-align: center;">
 <figcaption>Dev : « Je vais juste réécrire tout le module, ça ira plus vite. »</figcaption>
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/pet-sematary.jpg"
-  alt="Sometimes, dead is better — Jud Crandall, Simetierre" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/pet-sematary.webp"
+  alt="Sometimes, dead is better — Jud Crandall, Simetierre" width="500" height="315" style="max-width: 100%;" loading="lazy" />
 <figcaption>Jud Crandall, <em>Simetierre</em>. Il savait.</figcaption>
 </figure>
 
@@ -174,8 +174,8 @@ Vous relisez le ticket en espérant que le sens caché va se révéler, comme un
 [Magic Eye](https://fr.wikipedia.org/wiki/Autost%C3%A9r%C3%A9ogramme) pour développeurs.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/all-work-no-play.png"
-  alt="All work and no play makes Jack a dull boy — Shining" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/all-work-no-play.webp"
+  alt="All work and no play makes Jack a dull boy — Shining" width="1200" height="675" style="max-width: 100%;" loading="lazy" />
 <figcaption>POV : vous relisez le ticket pour la 19<sup>ème</sup> fois.
 <br/>Jack Torrance, <em>Shining</em></figcaption>
 </figure>
@@ -212,8 +212,8 @@ comprendre pourquoi cette ligne a changé.
 Le premier jet du fix est rarement le bon. Retirez 10%.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/annie-wilkes.jpg"
-  alt="Annie Wilkes lisant le manuscrit — Misery" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/annie-wilkes.webp"
+  alt="Annie Wilkes lisant le manuscrit — Misery" width="1280" height="720" style="max-width: 100%;" loading="lazy" />
 <figcaption>Votre reviewer quand le diff du bugfix fait 400 lignes.
 <br/>Annie Wilkes, <em>Misery</em></figcaption>
 </figure>
@@ -241,6 +241,6 @@ Parce que chaque bug résolu, c'est un chapitre de plus dans votre propre *Mémo
 Et contrairement aux romans de King, le monstre à la fin... c'est toujours vous.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/boogeyman.jpg"
-  alt="Le Croque-Mitaine — The Boogeyman" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/boogeyman.webp"
+  alt="Le Croque-Mitaine — The Boogeyman" width="540" height="556" style="max-width: 100%;" loading="lazy" />
 </figure>

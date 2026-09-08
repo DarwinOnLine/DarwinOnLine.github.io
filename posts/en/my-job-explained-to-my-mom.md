@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/hero.webp"
-  alt="A developer trying to explain their job" style="max-width: 100%;" loading="eager" />
+  alt="A developer trying to explain their job" width="430" height="300" style="max-width: 100%;" loading="eager" />
 </figure>
 
 It always starts the same way. A casual conversation, someone asks what I do for a living,
@@ -32,7 +32,7 @@ that drives you crazy.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/la-maison-qui-rend-fou.webp"
-  alt="The house that drives you crazy (The Twelve Tasks of Asterix)" style="max-width: 100%;" loading="lazy" />
+  alt="The house that drives you crazy (The Twelve Tasks of Asterix)" width="620" height="320" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 My job is to **build those buildings**. Not with bricks and mortar, but with instructions
@@ -65,7 +65,7 @@ And it'll crash (and not potatoes).
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/regis.webp"
-  alt="A computer following a recipe to the letter" style="max-width: 100%;" loading="lazy" />
+  alt="A computer following a recipe to the letter" width="605" height="341" style="max-width: 100%;" loading="lazy" />
 <figcaption>Régis is an idiot</figcaption>
 </figure>
 
@@ -81,7 +81,7 @@ number in the "date of birth" field), and everything falls apart.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/anakin-padme.webp"
-  alt="Anakin Padmé meme: I fixed the bug / Without creating a new one right?" style="max-width: 100%;" loading="lazy" />
+  alt="Anakin Padmé meme: I fixed the bug / Without creating a new one right?" width="487" height="491" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 A good chunk of my time is spent hunting these bugs. It's a bit like being a detective:
@@ -105,7 +105,7 @@ and a whole bunch of software connecting your request to the response.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/pipes.webp"
-  alt="The internet as plumbing" style="max-width: 100%;" loading="lazy" />
+  alt="The internet as plumbing" width="484" height="332" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 When you tap "View my photos" on your phone, your request travels through this whole
@@ -122,7 +122,7 @@ The truth is, they're not telling you everything.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/roumanoff.webp"
-  alt="They're not telling us everything" style="max-width: 100%;" loading="lazy" />
+  alt="They're not telling us everything" width="450" height="300" style="max-width: 100%;" loading="lazy" />
 <figcaption>Do you really need a caption?</figcaption>
 </figure>
 
@@ -167,7 +167,7 @@ Updates are for:
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/update-later.webp"
-  alt="Update later" style="max-width: 100%;" loading="lazy" />
+  alt="Update later" width="487" height="367" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 So no, Grandma, "Later" is not the right answer. Please do your updates.
@@ -185,7 +185,7 @@ or that Grandma's oven trips the breaker above thermostat 7.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/doge-vs-cheems.webp"
-  alt="Doge vs Cheems" style="max-width: 100%;" loading="lazy" />
+  alt="Doge vs Cheems" width="487" height="299" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 My job is knowing **what to build**, **why**, and **making sure it works**. AI helps me
@@ -243,5 +243,5 @@ I can just say: "Here, some good fellow wrote an article about it, read it."
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/drop-mic.webp"
-  alt="Mic drop" style="max-width: 100%;" loading="lazy" />
+  alt="Mic drop" width="485" height="274" style="max-width: 100%;" loading="lazy" />
 </figure>

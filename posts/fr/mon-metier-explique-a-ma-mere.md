@@ -11,7 +11,7 @@ limpide, prête à dégainer. Mais non. Quinze ans de métier et je bafouille en
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/hero.webp"
-  alt="Un développeur essayant d'expliquer son métier" style="max-width: 100%;" loading="eager" />
+  alt="Un développeur essayant d'expliquer son métier" width="430" height="300" style="max-width: 100%;" loading="eager" />
 </figure>
 
 Alors voilà. Cet article, c'est ma tentative de réponse claire. Pour toi maman, pour toi mémé, pour vous les enfants,
@@ -29,7 +29,7 @@ ouvre sur un formulaire. Oui, comme la maison qui rend fou.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/la-maison-qui-rend-fou.webp"
-  alt="La maison qui rend fou (Les douze travaux d'Astérix)" style="max-width: 100%;" loading="lazy" />
+  alt="La maison qui rend fou (Les douze travaux d'Astérix)" width="620" height="320" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 Mon métier, c'est de **construire ces bâtiments**. Pas avec des briques et du ciment, mais avec des instructions
@@ -60,7 +60,7 @@ Et ça plantera (non pas des patates).
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/regis.webp"
-  alt="Un ordinateur suivant une recette à la lettre" style="max-width: 100%;" loading="lazy" />
+  alt="Un ordinateur suivant une recette à la lettre" width="605" height="341" style="max-width: 100%;" loading="lazy" />
 <figcaption>Régis est un con</figcaption>
 </figure>
 
@@ -76,7 +76,7 @@ téléphone dans un champ prévu pour sa date de naissance), et tout se casse la
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/anakin-padme.webp"
-  alt="Anakin Padmé meme: I fixed the bug / Without creating a new one right?" style="max-width: 100%;" loading="lazy" />
+  alt="Anakin Padmé meme: I fixed the bug / Without creating a new one right?" width="487" height="491" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 Une bonne partie de mon temps, c'est traquer ces bugs. C'est un peu comme être détective : il faut trouver *où* ça a
@@ -100,7 +100,7 @@ ta demande et la réponse.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/pipes.webp"
-  alt="Internet comme de la plomberie" style="max-width: 100%;" loading="lazy" />
+  alt="Internet comme de la plomberie" width="484" height="332" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 Quand tu cliques sur « Voir mes photos » sur ton téléphone, ta demande voyage à travers tout ce réseau, arrive sur
@@ -117,7 +117,7 @@ dis pas tout.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/roumanoff.webp"
-  alt="On ne nous dit pas tout" style="max-width: 100%;" loading="lazy" />
+  alt="On ne nous dit pas tout" width="450" height="300" style="max-width: 100%;" loading="lazy" />
 <figcaption>Vous avez vraiment besoin d'une légende ?</figcaption>
 </figure>
 
@@ -161,7 +161,7 @@ Les mises à jour servent à :
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/update-later.webp"
-  alt="Update later" style="max-width: 100%;" loading="lazy" />
+  alt="Update later" width="487" height="367" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 Donc non, Mémé, « Plus tard » n'est pas la bonne réponse. Fais tes mises à jour. S'il te plaît. Tu ne vas rien casser.
@@ -179,7 +179,7 @@ au-delà du thermostat 7.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/doge-vs-cheems.webp"
-  alt="Doge vs Cheems" style="max-width: 100%;" loading="lazy" />
+  alt="Doge vs Cheems" width="487" height="299" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 Mon métier, c'est de savoir **quoi construire**, **pourquoi**, et de **vérifier que ça marche**.
@@ -233,5 +233,5 @@ je pourrai juste dire : « Tiens, un gars bien a écrit un article, lis-le. »
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/mon-metier-explique-a-ma-mere/drop-mic.webp"
-  alt="Et bam" style="max-width: 100%;" loading="lazy" />
+  alt="Et bam" width="485" height="274" style="max-width: 100%;" loading="lazy" />
 </figure>

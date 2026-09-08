@@ -11,9 +11,9 @@ This pace is unique to our industry. And if you don't adapt, you don't become ba
 Tech watch is what prevents that drift. Not an extra chore, not a luxury for enthusiasts with nothing else to do in the evening: a professional survival tool.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/me-dette.jpg"
+<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/me-dette.webp"
   alt="Mother ignoring drowning kid in pool meme - Drowning kid: My tech watch, Mother: Me,
-Kid being carried: Coding the same feature for the 12th time" style="max-width: 100%;" loading="eager" />
+Kid being carried: Coding the same feature for the 12th time" width="577" height="433" style="max-width: 100%;" loading="eager" />
 </figure>
 
 ## Why stay informed (beyond the obvious)
@@ -31,9 +31,9 @@ Kid being carried: Coding the same feature for the 12th time" style="max-width: 
 **To feed your curiosity.** Let's be honest: if you became a developer, it's probably because you like understanding how things work. Tech watch is fuel for that curiosity. It's stumbling upon an article that explains a concept you'd never encountered and feeling that little rush of "oh, I didn't know that was possible".
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/galaxy-brain.jpg"
+<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/galaxy-brain.webp"
   alt="Expanding brain meme - Level 1: I know my framework, Level 2: I follow tech news,
-Level 3: I read source code of libraries I use, Level 4: I read changelogs for fun" style="max-width: 100%;" loading="lazy" />
+Level 3: I read source code of libraries I use, Level 4: I read changelogs for fun" width="500" height="626" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 ## My sources: what works for me
@@ -63,9 +63,9 @@ The big advantage of RSS over social media or newsletters: **you choose your sou
 By the way, this blog has its own RSS feed ([here](/en/feed.xml)). If you like what you're reading, you know what to do. 😉
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/bad-good-veille.jpg"
+<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/bad-good-veille.webp"
   alt="Tuxedo Winnie the Pooh meme - Regular Pooh: Checking 15 bookmarks manually every morning,
-Fancy Pooh: RSS feed with everything in one place" style="max-width: 100%;" loading="lazy" />
+Fancy Pooh: RSS feed with everything in one place" width="687" height="500" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 ## Other sources to explore
@@ -89,9 +89,9 @@ Beyond my essentials, here are other avenues I browse regularly or recommend.
 Because that's the real issue. Sources aren't lacking. What's lacking is a method to keep tech watch from becoming a source of anxiety.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/panik-kalm-panik.jpg"
+<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/panik-kalm-panik.webp"
   alt="Panik Kalm Panik meme - Panik: I'm massively behind on tech trends, Kalm: I set up an RSS reader and curated my
-sources, Panik: 847 unread articles" style="max-width: 100%;" loading="lazy" />
+sources, Panik: 847 unread articles" width="500" height="688" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 ### The 15-minute rule
@@ -107,8 +107,8 @@ You won't read everything. That's not only normal, it's desirable. A title and f
 The classic mistake is saving everything "for later" without ever coming back. If you use a tool like Pocket or Wallabag, clean it up regularly. A reading list of 300 unread articles isn't tech watch anymore, it's organized guilt.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/dette-betaseries.png"
-    alt="BetaSeries screenshot with a long list of episodes to watch" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/dette-betaseries.webp"
+    alt="BetaSeries screenshot with a long list of episodes to watch" width="944" height="242" style="max-width: 100%;" loading="lazy" />
   <br/><small style="color:#888;">That's also a kind of organized guilt.</small>
 </p>
 
@@ -125,8 +125,8 @@ Every day, you do surface-level watch: headlines, summaries, trends. That's the 
 The two are complementary. The radar tells you "this thing exists". The sonar tells you "this is how this thing works". Don't only do radar (you stay superficial), don't only do sonar (you miss everything else).
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/dilemma.jpg"
-  alt="Two buttons meme - Sweating guy choosing between: Skim 20 articles to stay broad, and: Deep dive into one topic for 3 hours" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/dilemma.webp"
+  alt="Two buttons meme - Sweating guy choosing between: Skim 20 articles to stay broad, and: Deep dive into one topic for 3 hours" width="500" height="756" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 ## Tech watch as professional hygiene
@@ -140,8 +140,8 @@ The day you need a distributed caching solution, or a monitoring tool, or a vali
 That's what tech watch is. Not an encyclopedia in your head. A radar turned on.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/gigachad.jpg"
-  alt="Gigachad meme - Reads 2 articles a day, mass-marks the rest as read" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/apprendre-tous-les-jours-la-veille-techno-sans-se-noyer/gigachad.webp"
+  alt="Gigachad meme - Reads 2 articles a day, mass-marks the rest as read" width="500" height="576" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 Find your sources, set your pace, accept that you won't read everything. And if you're looking for a starting point, you're already in the right place. [Subscribe to this blog's RSS feed](/en/feed.xml) and start your list.

@@ -3,8 +3,8 @@
 *When your job evolves faster than your ability to process it.*
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/this-is-fine.jpg"
-  alt="This is fine" style="max-width: 100%;" loading="eager" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/this-is-fine.webp"
+  alt="This is fine" width="561" height="265" style="max-width: 100%;" loading="eager" />
 <figcaption>"This is Fine" © K.C. Green, Gunshow #648 (2013)</figcaption>
 </figure>
 
@@ -31,8 +31,8 @@ Rationally, you know it's just a tool. That it doesn't replace your understandin
 the gut.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/fraction-of-our-power.jpg"
-  alt="Look what they need to mimic a fraction of our power" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/fraction-of-our-power.webp"
+  alt="Look what they need to mimic a fraction of our power" width="500" height="558" style="max-width: 100%;" loading="lazy" />
 <figcaption>"Look what they need to mimic a fraction of our power" © Amazon / Invincible (2021)</figcaption>
 </figure>
 
@@ -52,8 +52,8 @@ are in a field, the more you overestimate your abilities, precisely because you 
 measure your own incompetence.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/mcarthur-wheeler.jpg"
-  alt="McArthur Wheeler, captured by the surveillance cameras" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/mcarthur-wheeler.webp"
+  alt="McArthur Wheeler, captured by the surveillance cameras" width="620" height="330" style="max-width: 100%;" loading="lazy" />
 <figcaption>McArthur Wheeler, captured by the very cameras he thought he could fool with lemon juice.</figcaption>
 </figure>
 
@@ -90,8 +90,8 @@ because those 30 seconds of AI only cover 20% of the work. The remaining 80% (va
 cases, maintainability), that's still you.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/iceberg.jpg"
-  alt="Iceberg: AI-generated code vs everything else" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/iceberg.webp"
+  alt="Iceberg: AI-generated code vs everything else" width="500" height="759" style="max-width: 100%;" loading="lazy" />
 <figcaption>Now try explaining that in a 15-minute standup.</figcaption>
 </figure>
 
@@ -110,8 +110,8 @@ It's a squeeze from both ends. Juniors can't get in, seniors aren't valued fairl
 that confuses productivity with rushing.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/productivity-rushing.jpg"
-  alt="They're the same picture: Productivity vs Rushing" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/productivity-rushing.webp"
+  alt="They're the same picture: Productivity vs Rushing" width="500" height="559" style="max-width: 100%;" loading="lazy" />
 <figcaption>"They're the same picture." © NBC / The Office (2005)</figcaption>
 </figure>
 
@@ -143,8 +143,8 @@ That's exactly it. AI hasn't just changed what we produce, it has broken the mec
 the line between productivity and compulsion fades.
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/im-in-this-photo.jpg"
-  alt="I'm in this photo and I don't like it" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/im-in-this-photo.webp"
+  alt="I'm in this photo and I don't like it" width="299" height="168" style="max-width: 100%;" loading="lazy" />
 </p>
 
 If you recognize yourself in one or more of these points: you're not alone. And you're not behind. The pace
@@ -168,8 +168,8 @@ Now that the discomfort is laid out, let's try to see clearly.
 - Code is increasingly easy to produce, so value shifts to judgment
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/lucidity.jpg"
-  alt="Barney Stinson ignoring the noise, staying focused on fundamentals" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/lucidity.webp"
+  alt="Barney Stinson ignoring the noise, staying focused on fundamentals" width="500" height="565" style="max-width: 100%;" loading="lazy" />
 </p>
 
 The difference between noise and signal is the long term. Noise evaporates. Signal confirms itself over time.
@@ -187,8 +187,8 @@ with an architectural choice involving business constraints, performance trade-o
 it goes in circles. That crossroads is your job.
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/ai-generated-horse.jpg"
-  alt="AI-generated code in the demo vs in production" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/ai-generated-horse.webp"
+  alt="AI-generated code in the demo vs in production" width="737" height="458" style="max-width: 100%;" loading="lazy" />
 </p>
 
 **Easy code has become free. Correct code remains expensive.** Anyone can generate a CRUD in 30 seconds.
@@ -213,8 +213,8 @@ A few principles that help me navigate through this fog:
 (your stack, your domain, your projects) and ignore the rest without guilt.
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/calm-cat.jpg"
-  alt="Everyone's panicking about AI replacing devs. I'm here wondering if I should upgrade to Node 54."
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/calm-cat.webp"
+  alt="Everyone's panicking about AI replacing devs. I'm here wondering if I should upgrade to Node 54." width="582" height="428"
   style="max-width: 100%;" loading="lazy" />
 </p>
 
@@ -241,8 +241,8 @@ sometimes painful. But the skin forming underneath is always stronger than the o
 The only truly dangerous thing would be pretending everything is fine. Or pretending everything is terrible.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/first-time.jpg"
-  alt="First time?" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/first-time.webp"
+  alt="First time?" width="716" height="447" style="max-width: 100%;" loading="lazy" />
 <figcaption>"First time?" © Netflix / The Ballad of Buster Scruggs (2018)</figcaption>
 </figure>
 

@@ -3,8 +3,8 @@
 *Quand ton métier avance plus vite que ta capacité à le digérer.*
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/this-is-fine.jpg"
-  alt="This is fine" style="max-width: 100%;" loading="eager" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/this-is-fine.webp"
+  alt="This is fine" width="561" height="265" style="max-width: 100%;" loading="eager" />
 <figcaption>"This is Fine" © K.C. Green, Gunshow #648 (2013)</figcaption>
 </figure>
 
@@ -32,8 +32,8 @@ Rationnellement, tu sais que c'est un outil. Que ça ne remplace pas ta compréh
 coup au plexus.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/fraction-of-our-power.jpg"
-  alt="Look what they need to mimic a fraction of our power" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/fraction-of-our-power.webp"
+  alt="Look what they need to mimic a fraction of our power" width="500" height="558" style="max-width: 100%;" loading="lazy" />
 <figcaption>"Look what they need to mimic a fraction of our power" © Amazon / Invincible (2021)</figcaption>
 </figure>
 
@@ -53,8 +53,8 @@ domaine, plus on surestime ses capacités, précisément parce qu'on n'a pas les
 propre incompétence.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/mcarthur-wheeler.jpg"
-  alt="McArthur Wheeler, photographié par les caméras de surveillance" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/mcarthur-wheeler.webp"
+  alt="McArthur Wheeler, photographié par les caméras de surveillance" width="620" height="330" style="max-width: 100%;" loading="lazy" />
 <figcaption>McArthur Wheeler, capturé par les caméras qu'il pensait tromper avec du jus de citron.</figcaption>
 </figure>
 
@@ -94,8 +94,8 @@ réponse c'est : parce que les 30 secondes de l'IA ne couvrent que 20% du trava
 intégration, edge cases, maintenabilité), c'est toujours toi.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/iceberg.jpg"
-  alt="Iceberg: AI-generated code vs everything else" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/iceberg.webp"
+  alt="Iceberg: AI-generated code vs everything else" width="500" height="759" style="max-width: 100%;" loading="lazy" />
 <figcaption>Mais essaie d'expliquer ça dans un standup de 15 minutes.</figcaption>
 </figure>
 
@@ -116,8 +116,8 @@ C'est une compression par les deux bouts. Les juniors n'entrent plus, les senior
 juste mesure. Et entre les deux, un marché qui confond productivité et précipitation.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/productivity-rushing.jpg"
-  alt="They're the same picture: Productivity vs Rushing" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/productivity-rushing.webp"
+  alt="They're the same picture: Productivity vs Rushing" width="500" height="559" style="max-width: 100%;" loading="lazy" />
 <figcaption>"They're the same picture." © NBC / The Office (2005)</figcaption>
 </figure>
 
@@ -149,8 +149,8 @@ permettait de dire "c'est assez pour aujourd'hui". Quand lancer un agent prend t
 faire ressemble à du temps perdu, la frontière entre productivité et compulsion s'efface.
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/im-in-this-photo.jpg"
-  alt="I'm in this photo and I don't like it" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/im-in-this-photo.webp"
+  alt="I'm in this photo and I don't like it" width="299" height="168" style="max-width: 100%;" loading="lazy" />
 </p>
 
 Si tu te reconnais dans un ou plusieurs de ces points : tu n'es pas seul. Et tu n'es pas en retard. Le rythme
@@ -174,8 +174,8 @@ Maintenant que le malaise est posé, essayons d'y voir clair.
 - Le code est de plus en plus facile à produire, donc la valeur se déplace vers le jugement
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/lucidity.jpg"
-  alt="Barney Stinson ignoring the noise, staying focused on fundamentals" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/lucidity.webp"
+  alt="Barney Stinson ignoring the noise, staying focused on fundamentals" width="500" height="565" style="max-width: 100%;" loading="lazy" />
 </p>
 
 La différence entre le bruit et le signal, c'est le long terme. Le bruit s'évapore. Le signal se confirme avec
@@ -193,8 +193,8 @@ Confronte-la à un choix d'architecture avec des contraintes métier, des compro
 technique héritée, elle tourne en rond. Ce carrefour, c'est ton métier.
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/ai-generated-horse.jpg"
-  alt="AI-generated code in the demo vs in production" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/ai-generated-horse.webp"
+  alt="AI-generated code in the demo vs in production" width="737" height="458" style="max-width: 100%;" loading="lazy" />
 </p>
 
 **Le code facile est devenu gratuit. Le code juste reste cher.** N'importe qui peut générer un CRUD en
@@ -220,8 +220,8 @@ Quelques principes qui m'aident à naviguer dans ce brouillard :
 *ton* contexte (ta stack, ton domaine, tes projets) et ignore le reste sans culpabilité.
 
 <p style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/calm-cat.jpg"
-  alt="Everyone's panicking about AI replacing devs. I'm here wondering if I should upgrade to Node 54."
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/calm-cat.webp"
+  alt="Everyone's panicking about AI replacing devs. I'm here wondering if I should upgrade to Node 54." width="582" height="428"
   style="max-width: 100%;" loading="lazy" />
 </p>
 
@@ -249,8 +249,8 @@ La seule chose qui serait vraiment dangereuse, ce serait de faire semblant que t
 que tout va mal.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/first-time.jpg"
-  alt="First time?" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/developpeur-a-l-ere-de-l-ia-entre-vertige-et-lucidite/first-time.webp"
+  alt="First time?" width="716" height="447" style="max-width: 100%;" loading="lazy" />
 <figcaption>"First time?" © Netflix / The Ballad of Buster Scruggs (2018)</figcaption>
 </figure>
 

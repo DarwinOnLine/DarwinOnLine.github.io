@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/hero.webp"
-  alt="Échiquier vu de dessus : d'un côté des pièces blanches en forme de puces électroniques (l'IA), de l'autre des pièces sombres surmontées de dômes institutionnels (l'État), face à face avec un accent rouge au centre"
+  alt="Échiquier vu de dessus : d'un côté des pièces blanches en forme de puces électroniques (l'IA), de l'autre des pièces sombres surmontées de dômes institutionnels (l'État), face à face avec un accent rouge au centre" width="1024" height="1024"
   style="max-width: min(512px, 100%);" loading="eager" />
 </figure>
 
@@ -31,7 +31,7 @@ ciblage létal est floue, et c'est précisément ce flou qui les dérange.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/liar.webp"
-  alt="Mème Anakin et Padmé en quatre cases : on analyse juste les images des drones, pour du renseignement, et le silence gêné qui suit" style="max-width: 100%;" loading="lazy" />
+  alt="Mème Anakin et Padmé en quatre cases : on analyse juste les images des drones, pour du renseignement, et le silence gêné qui suit" width="491" height="495" style="max-width: 100%;" loading="lazy" />
 <figcaption>« Juste du renseignement », qu'ils disaient.</figcaption>
 </figure>
 
@@ -71,7 +71,7 @@ rien documenté de tel : il a juste signé, vite, et accepté les conditions. Pa
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/pika.webp"
-  alt="Mème Surprised Pikachu : Anthropic documente publiquement comment ses modèles peuvent être détournés, puis se fait blacklister" style="max-width: 100%;" loading="lazy" />
+  alt="Mème Surprised Pikachu : Anthropic documente publiquement comment ses modèles peuvent être détournés, puis se fait blacklister" width="491" height="429" style="max-width: 100%;" loading="lazy" />
 <figcaption>Faute avouée, pas pardonnée du tout.</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ tape donc plus fort sur une boîte américaine que sur une IA de Pékin. De la "
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/pam.webp"
-  alt="Mème « They're the same picture » : deux photos étiquetées « OpenAI's red lines » et « Anthropic's red lines », Pam affirme que c'est la même image" style="max-width: 100%;" loading="lazy" />
+  alt="Mème « They're the same picture » : deux photos étiquetées « OpenAI's red lines » et « Anthropic's red lines », Pam affirme que c'est la même image" width="491" height="552" style="max-width: 100%;" loading="lazy" />
 <figcaption>Enfin... sauf pour l'administration Trump.</figcaption>
 </figure>
 

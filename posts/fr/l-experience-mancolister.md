@@ -3,8 +3,8 @@
 *Ou comment j'ai laissé Claude écrire presque 20 000 lignes de code pendant que je jouais au client relou*
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/collection.jpg"
-  alt="Ma collection" style="max-width: 100%;" loading="eager" />
+  <img src="/assets/images/posts/l-experience-mancolister/collection.webp"
+  alt="Ma collection" width="1200" height="591" style="max-width: 100%;" loading="eager" />
 <figcaption>Des loisirs de vieux je vous dis</figcaption>
 </figure>
 
@@ -22,8 +22,8 @@ Pour établir ces listes, le classique reste le tableur, il existe quelques solu
 mais globalement, les listes philatéliques par année et avec cote ne sont pas facilement disponibles en ligne.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/mancoliste.jpg"
-  alt="Mancoliste" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/mancoliste.webp"
+  alt="Mancoliste" width="539" height="294" style="max-width: 100%;" loading="lazy" />
 <figcaption>Il y a des versions hardcore aussi</figcaption>
 </figure>
 
@@ -69,8 +69,8 @@ PAGE à la main, c'était en tout cas le cas il y a quelques années quand j'ava
 - [StampWorld](https://www.stampworld.com) : Un genre de catalogue ouvert qui permet également l'achat et la vente.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/et-c-est-parti.jpg"
-  alt="Et c'est parti" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/et-c-est-parti.webp"
+  alt="Et c'est parti" width="1200" height="778" style="max-width: 100%;" loading="lazy" />
 <figcaption>POV: Tu te lances sur ton projet de philatélie</figcaption>
 </figure>
 
@@ -88,8 +88,8 @@ Découpage en épics et stories.
 **4. Implementation** : Développement story par story, avec rétrospective après chaque épic.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/bmad.png"
-    alt="Workflow BMAD" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/bmad.webp"
+    alt="Workflow BMAD" width="878" height="898" style="max-width: 100%;" loading="lazy" />
     <figcaption>Workflow standard (© <a href="__PROT0__" target="_blank">sfeir.dev</a>)</figcaption>
 </figure>
 
@@ -124,8 +124,8 @@ Pour m'accompagner, je peux compter sur mon équipe virtuelle :
 Deux sources, deux problèmes différents.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/le-scraper.jpg"
-  alt="LE scraper" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/le-scraper.webp"
+  alt="LE scraper" width="1080" height="606" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 ### timbres-de-france.com
@@ -225,8 +225,8 @@ L'app est en production. J'ai galéré pour la publier sur mon NAS en automatiqu
 malgré la cible de déploiement est tenue.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/mancolister.jpg"
-    alt="One thing at a time" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/mancolister.webp"
+    alt="One thing at a time" width="1271" height="932" style="max-width: 100%;" loading="lazy" />
 </p>
 
 Je l'utilise. Elle fait ce que je voulais qu'elle fasse.

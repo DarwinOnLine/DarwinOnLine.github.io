@@ -7,8 +7,8 @@ You pay for your Claude Code, ChatGPT Pro, or GitHub Copilot subscription. Maybe
 What you use every day is funded by tens of billions of dollars in venture capital, colossal energy infrastructure, and a collective bet that "it'll eventually become profitable." We're in the Uber phase of AI: dirt-cheap rides funded by investors hoping that volume will eventually offset losses.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/free-real-estate.jpg"
-    alt="It's free real estate meme - Your $20/month AI subscription" style="max-width: 100%;" loading="eager" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/free-real-estate.webp"
+    alt="It's free real estate meme - Your $20/month AI subscription" width="569" height="411" style="max-width: 100%;" loading="eager" />
 </p>
 
 Except this time, the amounts at stake make Uber look like a lemonade stand.
@@ -26,8 +26,8 @@ Do the math. In 2024, we were talking hundreds of millions. By 2027, we'll be ta
 For a single model.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/money-printer.gif"
-    alt="Money printer go brrr - Jerome Powell making it rain" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/money-printer.webp"
+    alt="Money printer go brrr - Jerome Powell making it rain" width="480" height="271" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ### Inference: the silent money pit
@@ -39,8 +39,8 @@ OpenAI spent [$8.7 billion on inference](https://www.theregister.com/2025/11/12/
 And Sam Altman himself [confirmed in January 2025](https://fortune.com/2025/01/07/sam-altman-openai-chatgpt-pro-subscription-losing-money-tech/) that OpenAI was **losing money on the $200/month Pro plan**, because users consume far more than expected. You read that right: even at $200 a month, the math doesn't work out.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/burning-money.jpg"
-    alt="Guy throwing money into fire meme" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/burning-money.webp"
+    alt="Guy throwing money into fire meme" width="487" height="369" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ## Who's footing the bill today?
@@ -74,8 +74,8 @@ The similarities are striking. [Sam Altman himself](https://www.cnbc.com/2025/10
 But here's the crucial nuance: after the 2000 crash, Amazon went from $107 to $7 per share, before becoming the giant we know today. The "useless" fiber from the 2000s became the backbone of YouTube, Netflix, and cloud computing. **A bubble doesn't mean the technology is dead. It means today's investors risk paying for the infrastructure that others will exploit tomorrow.**
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/clown.jpg"
-    alt="Clown applying makeup meme about AI business model" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/clown.webp"
+    alt="Clown applying makeup meme about AI business model" width="500" height="532" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ### 95% freeloaders
@@ -119,8 +119,8 @@ All [HBM memory production for 2026 is already sold out](https://www.artificiali
 AI doesn't just depend on money and energy. It depends on a geopolitically fragile supply chain, concentrated in a handful of companies and countries.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/gun-point-church.jpg"
-    alt="Gun point church meme - Your AI subscription threatened by global chip supply chain threatened by one earthquake in Taiwan" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/gun-point-church.webp"
+    alt="Gun point church meme - Your AI subscription threatened by global chip supply chain threatened by one earthquake in Taiwan" width="434" height="246" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ### The pharaonic investments
@@ -148,8 +148,8 @@ The most troubling part is that according to the [Harvard Business Review](https
 This is where the ROI math changes: if AI can replace an $80,000/year employee with a $20,000/year subscription, the billions invested in infrastructure are justified differently. Not by the $20/month subscription you pay, but by the salaries companies will no longer have to pay.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/surprised-pikachu.jpg"
-    alt="Surprised Pikachu meme - Companies fire 50% of staff for AI, 56% report zero benefits" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/surprised-pikachu.webp"
+    alt="Surprised Pikachu meme - Companies fire 50% of staff for AI, 56% report zero benefits" width="483" height="423" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ## What about tomorrow? The honest counterarguments
@@ -199,8 +199,8 @@ Ilya Sutskever, co-founder of OpenAI, [warned at NeurIPS 2024](https://dlyog.com
 The result: we're spending exponentially more for increasingly marginal gains.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/trade-offer.jpg"
-    alt="Trade offer meme - I receive: Your data + $200/month, You receive: Subsidized AI (for now)" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/trade-offer.webp"
+    alt="Trade offer meme - I receive: Your data + $200/month, You receive: Subsidized AI (for now)" width="500" height="637" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ## What this means for us, developers
@@ -230,8 +230,8 @@ The takeaway isn't "AI sucks, don't touch it." It's: **build your skills so you 
 AI is a tremendous lever. But a lever you rent, not one you own. And the landlord can change the terms of the lease whenever they want. Diversify your providers, explore open source, and never build your value proposition on an API you don't control.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/distracted-boyfriend.jpg"
-    alt="Distracted boyfriend meme - Developers looking at AI doing everything for $20/month, ignoring actual coding skills" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/le-vrai-cout-de-l-ia-quand-la-facture-arrivera/distracted-boyfriend.webp"
+    alt="Distracted boyfriend meme - Developers looking at AI doing everything for $20/month, ignoring actual coding skills" width="433" height="287" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ## TL;DR: nothing is free

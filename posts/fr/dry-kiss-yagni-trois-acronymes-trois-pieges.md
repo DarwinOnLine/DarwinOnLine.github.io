@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/hero.webp"
-  alt="Un cerbère à trois têtes nommées DRY, KISS et YAGNI, qui aboient chacune dans une direction différente" style="max-width: min(512px, 100%);" loading="eager" />
+  alt="Un cerbère à trois têtes nommées DRY, KISS et YAGNI, qui aboient chacune dans une direction différente" width="1080" height="1080" style="max-width: min(512px, 100%);" loading="eager" />
 </figure>
 
 Tu les as déjà croisés : dans un bouquin, dans tes cours, au détour d'une revue de code. `DRY`, `KISS`, `YAGNI`, trois
@@ -42,7 +42,7 @@ Sauf que t'as déjà 17 recettes avec de la béchamel et tu as recopié scrupule
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/bechamel.webp"
-  alt="Bart Simpson puni au tableau, écrivant 'le_recette_de_bechamel()' en boucle" style="max-width: 100%;" loading="lazy" />
+  alt="Bart Simpson puni au tableau, écrivant 'le_recette_de_bechamel()' en boucle" width="1000" height="755" style="max-width: 100%;" loading="lazy" />
 <figcaption>Toi, recopiant ta béchamel pour la 17e fois</figcaption>
 </figure>
 
@@ -146,7 +146,7 @@ Bon déjà on va évacuer ça :
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/kiss-band.webp"
-  alt="Le groupe KISS" style="max-width: 100%;" loading="lazy" />
+  alt="Le groupe KISS" width="275" height="183" style="max-width: 100%;" loading="lazy" />
 <figcaption>T'es hors sujet Michel</figcaption>
 </figure>
 
@@ -328,7 +328,7 @@ $content = exportCsv($rows);
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/skeletton.webp"
-  alt="Un squelette attablé à un bureau, ayant attendu si longtemps qu'il n'en reste que les os" style="max-width: 100%;" loading="lazy" />
+  alt="Un squelette attablé à un bureau, ayant attendu si longtemps qu'il n'en reste que les os" width="500" height="609" style="max-width: 100%;" loading="lazy" />
 <figcaption>Mon XmlExporter, qui attend le jour où on en aura besoin</figcaption>
 </figure>
 
@@ -388,7 +388,7 @@ Sauf qu'elles ne tirent pas toutes avec la même force.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/triangle.svg"
-  alt="Triangle DRY, KISS, YAGNI : DRY au sommet, à distance de KISS et YAGNI proches l'un de l'autre. Deux arêtes longues et chaudes, une arête courte et froide entre KISS et YAGNI."
+  alt="Triangle DRY, KISS, YAGNI : DRY au sommet, à distance de KISS et YAGNI proches l'un de l'autre. Deux arêtes longues et chaudes, une arête courte et froide entre KISS et YAGNI." width="400" height="500"
   style="width: 100%; max-width: 480px; height: auto;" loading="lazy" />
 <figcaption>Deux arêtes brûlantes, une tiède. Le triangle n'est pas équilatéral.</figcaption>
 </figure>

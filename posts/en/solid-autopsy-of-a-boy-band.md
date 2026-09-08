@@ -5,7 +5,7 @@ under the glitter.*
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/hero.webp"
-  alt="Parody album cover of a 2000s boy band called SOLID: five young men posing around a big muscular rock, all in Y2K chrome typography"
+  alt="Parody album cover of a 2000s boy band called SOLID: five young men posing around a big muscular rock, all in Y2K chrome typography" width="1024" height="1024"
   style="max-width: min(512px, 100%);" loading="eager" />
 <figcaption>Ever heard of the <a href="https://festivalcailloucostaud.com/" target="_blank" rel="noopener">Caillou Costaud</a> festival? That's French for "sturdy pebble".</figcaption>
 </figure>
@@ -57,7 +57,7 @@ You wanted to make change lighter, you made it heavier. The exact opposite.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/gru-emiettage.webp"
-  alt="Gru's plan meme in four panels: split every responsibility into its own class, then realize the logic that changes together ends up scattered" style="max-width: 100%;" loading="lazy" />
+  alt="Gru's plan meme in four panels: split every responsibility into its own class, then realize the logic that changes together ends up scattered" width="700" height="449" style="max-width: 100%;" loading="lazy" />
 <figcaption>The plan was perfect.</figcaption>
 </figure>
 
@@ -106,7 +106,7 @@ Two principles the same people recite in the same breath... beating each other u
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/distracted-ocp.webp"
-  alt="Distracted boyfriend meme: a dev looks away from today's actual need to ogle future extension points" style="max-width: 100%;" loading="lazy" />
+  alt="Distracted boyfriend meme: a dev looks away from today's actual need to ogle future extension points" width="750" height="500" style="max-width: 100%;" loading="lazy" />
 <figcaption>YAGNI is not amused.</figcaption>
 </figure>
 
@@ -205,7 +205,7 @@ function openTheShow(Singer $singer): void
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/one-job-playback.webp"
-  alt="'You had one job' meme: the lip-syncing member had a single task, sing live, and he throws an exception" style="max-width: 100%;" loading="lazy" />
+  alt="'You had one job' meme: the lip-syncing member had a single task, sing live, and he throws an exception" width="1024" height="1024" style="max-width: 100%;" loading="lazy" />
 <figcaption>Substitutability has left the building.</figcaption>
 </figure>
 
@@ -266,7 +266,7 @@ architecture.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/trade-offer-dip.webp"
-  alt="'Trade offer' meme: I receive an interface, you receive a single implementation, forever" style="max-width: 100%;" loading="lazy" />
+  alt="'Trade offer' meme: I receive an interface, you receive a single implementation, forever" width="500" height="654" style="max-width: 100%;" loading="lazy" />
 <figcaption>Inversion, hold the inversion.</figcaption>
 </figure>
 
@@ -318,7 +318,7 @@ They sold you five artists; it was two songwriters from 1974 dressed up in 2000s
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/always-has-been-1974.webp"
-  alt="Two astronauts meme: 'Wait, SOLID is just coupling and cohesion?' — 'Always has been'" style="max-width: 100%;" loading="lazy" />
+  alt="Two astronauts meme: 'Wait, SOLID is just coupling and cohesion?' — 'Always has been'" width="889" height="500" style="max-width: 100%;" loading="lazy" />
 <figcaption>Two songwriters. Five costumes.</figcaption>
 </figure>
 
@@ -349,7 +349,7 @@ giving everything on every track, but if you let that happen, it's noise, not mu
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/solid-autopsie-d-un-boys-band/ampli-onze.webp"
-  alt="Spinal Tap meme: the amp that goes up to eleven, the dogma cranking every principle to the max" style="max-width: 100%;" loading="lazy" />
+  alt="Spinal Tap meme: the amp that goes up to eleven, the dogma cranking every principle to the max" width="681" height="367" style="max-width: 100%;" loading="lazy" />
 <figcaption>Eleven. Why not ten? Because this one goes to eleven.</figcaption>
 </figure>
 

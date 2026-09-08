@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/hero.webp"
-  alt="Meme Is this mastery?" style="max-width: 100%;" loading="eager" />
+  alt="Meme Is this mastery?" width="490" height="440" style="max-width: 100%;" loading="eager" />
 </figure>
 
 Tu l'as déjà vu, ce post LinkedIn, de celui qui dit en substance : j'ai sorti mon SaaS en un weekend grâce à Claude.
@@ -84,7 +84,7 @@ mais le sujet n'est pas là : d'autres en parleront aussi, mais lui il en aura p
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/galaxy-brain.webp"
-  alt="Galaxy Brain" style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="Galaxy Brain" width="490" height="614" style="max-width: min(400px, 100%);" loading="lazy" />
 </figure>
 
 ### Acte 2 : L'économie cachée de la posture
@@ -116,7 +116,7 @@ de celui qui a posé trois questions la veille.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/2-guys-on-a-bus.webp"
-  alt="Two guys on a bus" style="max-width: min(500px, 100%);" loading="lazy" />
+  alt="Two guys on a bus" width="490" height="434" style="max-width: min(500px, 100%);" loading="lazy" />
 </figure>
 
 ### Acte 4 : Ça concerne que les dévs ?
@@ -233,7 +233,7 @@ Au bureau, il prétend maîtriser ce qu'il découvre. À la maison, il prétend 
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/la-comedie-de-la-maitrise/spiderman-pointing-spiderman.webp"
-  alt="Spider-Man pointing at Spider-Man" style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="Spider-Man pointing at Spider-Man" width="490" height="276" style="max-width: min(400px, 100%);" loading="lazy" />
 </figure>
 
 Si je peux en parler, c'est parce que j'ai fait des choix de mon côté. Pas par vertu, par nécessité. Ça ne me met pas

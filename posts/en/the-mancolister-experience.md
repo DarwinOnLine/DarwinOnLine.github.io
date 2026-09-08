@@ -3,8 +3,8 @@
 *Or how I let Claude write nearly 20,000 lines of code while I played the annoying client*
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/collection.jpg"
-  alt="My collection" style="max-width: 100%;" loading="eager" />
+  <img src="/assets/images/posts/l-experience-mancolister/collection.webp"
+  alt="My collection" width="1200" height="591" style="max-width: 100%;" loading="eager" />
 <figcaption>Old people hobbies, I'm telling you</figcaption>
 </figure>
 
@@ -22,8 +22,8 @@ To build these lists, the classic approach is a spreadsheet. There are a few opa
 but overall, philatelic lists by year with valuations aren't easily available online.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/mancoliste.jpg"
-  alt="Mancoliste" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/mancoliste.webp"
+  alt="Mancoliste" width="539" height="294" style="max-width: 100%;" loading="lazy" />
 <figcaption>There are hardcore versions too</figcaption>
 </figure>
 
@@ -69,8 +69,8 @@ to have stayed the same but keeps being updated
 - [StampWorld](https://www.stampworld.com): A kind of open catalogue that also allows buying and selling.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/et-c-est-parti.jpg"
-  alt="Let's go" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/et-c-est-parti.webp"
+  alt="Let's go" width="1200" height="778" style="max-width: 100%;" loading="lazy" />
 <figcaption>POV: You're diving into your philately project</figcaption>
 </figure>
 
@@ -88,8 +88,8 @@ Breaking down into epics and stories.
 **4. Implementation** — Development story by story, with a retrospective after each epic.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/bmad.png"
-    alt="BMAD Workflow" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/bmad.webp"
+    alt="BMAD Workflow" width="878" height="898" style="max-width: 100%;" loading="lazy" />
     <figcaption>Standard workflow (© <a href="https://www.sfeir.dev/ia/bmad-method-comment-revolutionner-le-developpement-avec-lia-agentique" target="_blank">sfeir.dev</a>)</figcaption>
 </figure>
 
@@ -124,8 +124,8 @@ To help me along, I can count on my virtual team:
 Two sources, two different problems.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/le-scraper.jpg"
-  alt="THE scraper" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/le-scraper.webp"
+  alt="THE scraper" width="1080" height="606" style="max-width: 100%;" loading="lazy" />
 </figure>
 
 ### timbres-de-france.com
@@ -225,8 +225,8 @@ The app is in production. I struggled to publish it automatically on my NAS but 
 despite the deployment target has been kept.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/l-experience-mancolister/mancolister.jpg"
-    alt="Mancolister" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/l-experience-mancolister/mancolister.webp"
+    alt="Mancolister" width="1271" height="932" style="max-width: 100%;" loading="lazy" />
 </p>
 
 I use it. It does what I wanted it to do.

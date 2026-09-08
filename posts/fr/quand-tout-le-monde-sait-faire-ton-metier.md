@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/how-to-draw-an-owl.webp"
-  alt="How to draw an owl: Step 1, draw some circles. Step 2, draw the rest of the fucking owl." style="max-width: 100%;" loading="eager" />
+  alt="How to draw an owl: Step 1, draw some circles. Step 2, draw the rest of the fucking owl." width="530" height="453" style="max-width: 100%;" loading="eager" />
   <figcaption>
     Étape 1 : utilise l'outil. Étape 2 : fais tout le reste (ce que l'outil ne sait pas faire).<br>
     ... C'est une traduction littéraire.
@@ -46,7 +46,7 @@ n'exigeait plus des heures en chambre noire.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/anyone-can-cook.webp"
-  alt="Gusteau dans Ratatouille : Anyone can cook!" style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Gusteau dans Ratatouille : Anyone can cook!" width="735" height="1008" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>"Anyone can cook!" — Gusteau. Spoiler : la vraie morale du film, c'est que non.</figcaption>
 </figure>
 
@@ -77,7 +77,7 @@ C'est une piqûre d'ego. Désagréable, mais saine. Et si on met l'ego de côté
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/two-buttons.webp"
-  alt="Meme Two Buttons : un homme transpire en hésitant entre 'Protect my ego' et 'Actually learn something'" style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Meme Two Buttons : un homme transpire en hésitant entre 'Protect my ego' et 'Actually learn something'" width="488" height="739" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>Spoiler : le bouton de droite n'a presque jamais été pressé.</figcaption>
 </figure>
 
@@ -104,7 +104,7 @@ la sienne.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/behind-the-scene.webp"
-  alt="Tournage de Matrix : des techniciens en combinaison verte soutiennent les acteurs, invisibles à l'écran" style="max-width: 100%;" loading="lazy" />
+  alt="Tournage de Matrix : des techniciens en combinaison verte soutiennent les acteurs, invisibles à l'écran" width="693" height="343" style="max-width: 100%;" loading="lazy" />
   <figcaption>L'expertise, c'est la combinaison verte : indispensable au résultat, invisible dans le produit fini.</figcaption>
 </figure>
 
@@ -158,7 +158,7 @@ Ce n'est pas un débat. C'est encore un mur. Celui de la **croyance**.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/npc.webp"
-  alt="Meme NPC : 'The tool will improve' — 'Cool. Who fixes it when it breaks?' — NPC fronce les sourcils" style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="Meme NPC : 'The tool will improve' — 'Cool. Who fixes it when it breaks?' — NPC fronce les sourcils" width="489" height="465" style="max-width: min(400px, 100%);" loading="lazy" />
   <figcaption>Réponse pré-programmée détectée.</figcaption>
 </figure>
 
@@ -208,7 +208,7 @@ reconnaît sa réussite.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/skinner-out-of-touch.webp"
-  alt="Principal Skinner : Am I out of touch? No, it's the children who are wrong." style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Principal Skinner : Am I out of touch? No, it's the children who are wrong." width="484" height="696" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>La tentation est grande. Mais contrairement à Skinner, tu n'es pas sûr de la réponse.</figcaption>
 </figure>
 
@@ -267,7 +267,7 @@ conduit correctement. Le verglas, c'est là que l'expertise du conducteur fait l
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/im-in-danger.webp"
-  alt="Ralph Wiggum dans le bus : (chuckles) I'm in danger" style="max-width: min(300px, 100%);" loading="lazy" />
+  alt="Ralph Wiggum dans le bus : (chuckles) I'm in danger" width="679" height="374" style="max-width: min(300px, 100%);" loading="lazy" />
   <figcaption>Quand tu réalises que le GPS ne connaît pas le mot "verglas".</figcaption>
 </figure>
 
@@ -318,6 +318,6 @@ Ce que tu en fais dépend de toi.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/quand-tout-le-monde-sait-faire-ton-metier/improvise-adapt-overcome.webp"
-  alt="Bear Grylls : Improvise. Adapt. Overcome." style="max-width: min(400px, 100%);" loading="lazy" />
+  alt="Bear Grylls : Improvise. Adapt. Overcome." width="800" height="450" style="max-width: min(400px, 100%);" loading="lazy" />
   <figcaption>Mais mange pas des yeux d'oursin.</figcaption>
 </figure>

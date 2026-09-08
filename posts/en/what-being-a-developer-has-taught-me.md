@@ -7,8 +7,8 @@ that I read with great interest back in 2015.
 Years have passed, experiences have piled up, and I've ended up with my own convictions to share.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/learn.jpg"
-    alt="When I was your age, I was your age" style="max-width: 100%;" loading="eager" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/learn.webp"
+    alt="When I was your age, I was your age" width="477" height="489" style="max-width: 100%;" loading="eager" />
 </p>
 
 What follows is a blend of his ideas, my own, and everything the job has taught me in between.
@@ -16,8 +16,8 @@ What follows is a blend of his ideas, my own, and everything the job has taught 
 ## A complex project is a simple project that has evolved
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/simple-complex.jpg"
-    alt="" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/simple-complex.webp"
+    alt="" width="700" height="596" style="max-width: 100%;" loading="lazy" />
 </p>
 
 When you start a new project, a new application, a website, or even add a feature to an existing
@@ -44,8 +44,8 @@ at each iteration, your machine will work and be capable of doing more.
 ## Do one thing at a time
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/one-thing.jpg"
-    alt="One thing at a time" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/one-thing.webp"
+    alt="One thing at a time" width="600" height="447" style="max-width: 100%;" loading="lazy" />
 </p>
 
 This principle applies to development, but first and foremost in general. If you encounter an
@@ -64,7 +64,7 @@ you are to introduce silent regressions.
 
 <p style="text-align: center;">
   <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/quand-je-regarde-logs.webp"
-    alt="" style="max-width: 100%;" loading="lazy" />
+    alt="" width="219" height="78" style="max-width: 100%;" loading="lazy" />
 </p>
 
 If not before anything else. It may seem trivial at the beginning of a project, but the first
@@ -77,8 +77,8 @@ And of course, even though most logging systems do it already, timestamp everyth
 ## Everything you code must be executed at least once
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/bug-plane.jpg"
-    alt="It only happens to others, y'know." style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/bug-plane.webp"
+    alt="It only happens to others, y'know." width="300" height="191" style="max-width: 100%;" loading="lazy" />
 </p>
 
 This seems like common sense. You might think that unit tests and integration tests are there to
@@ -103,8 +103,8 @@ factors and more are covered by
 > It always takes longer than you expect, even when you take into account Hofstadter's Law.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/hofstader.jpg"
-    alt="Hofstadter" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/hofstader.webp"
+    alt="Hofstadter" width="474" height="217" style="max-width: 100%;" loading="lazy" />
 </p>
 
 ...and it's very hard to explain to your scrum master or your sales team without looking like a
@@ -131,8 +131,8 @@ working around problems than solving them. So track it, own it, and above all pl
 A `TODO` in the code is an IOU. If nobody ever addresses it, that's bankruptcy in the making.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/gaston-dette.jpg"
-  alt="Gaston Lagaffe — debt piling up" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/gaston-dette.webp"
+  alt="Gaston Lagaffe — debt piling up" width="335" height="209" style="max-width: 100%;" loading="lazy" />
 <figcaption>Gaston is drowning in debt too. © Franquin</figcaption>
 </figure>
 
@@ -152,8 +152,8 @@ quality / cost / time triangle isn't just a PowerPoint slide: if you add scope w
 deadlines or budget, quality is what suffers. And you're the one who'll carry it.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/yes-man.jpg"
-  alt="Yes Man" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/yes-man.webp"
+  alt="Yes Man" width="620" height="336" style="max-width: 100%;" loading="lazy" />
 <figcaption>Don't be a Yes Man.</figcaption>
 </figure>
 
@@ -163,8 +163,8 @@ everything is, then nothing is.
 ## Understand what you're working on
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/getit.gif"
-    alt="Get it" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/getit.webp"
+    alt="Get it" width="382" height="200" style="max-width: 100%;" loading="lazy" />
 </p>
 
 Many of your projects will involve modifying or evolving existing code. So take the time to truly
@@ -196,8 +196,8 @@ you time; on an opaque one, it'll just reproduce the chaos.
 ## There will always be bugs
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/bugs.jpg"
-    alt="" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/bugs.webp"
+    alt="" width="245" height="205" style="max-width: 100%;" loading="lazy" />
 </p>
 
 And mark my words. This doesn't mean you're incompetent, just that you can't think of everything.
@@ -211,8 +211,8 @@ the end user encounters the issue.
 ## Take the time to solve problems
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/multitask.gif"
-    alt="" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/multitask.webp"
+    alt="" width="215" height="150" style="max-width: 100%;" loading="lazy" />
 </p>
 
 As a consequence of the previous point, take the time to solve problems — make it a recurring
@@ -246,8 +246,8 @@ maybe it's doing too many things — which is precisely the definition of the **
 break it up.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/naming.jpg"
-  alt="Naming things" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/naming.webp"
+  alt="Naming things" width="680" height="380" style="max-width: 100%;" loading="lazy" />
 <figcaption>But don't be dumb about it either.</figcaption>
 </figure>
 
@@ -259,8 +259,8 @@ just as crucial, is YAGNI —
 they boil down to one sentence: only code what you need, and keep it simple.
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/kiss-yagni.jpg"
-    alt="If it works, it works." style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/kiss-yagni.webp"
+    alt="If it works, it works." width="644" height="475" style="max-width: 100%;" loading="lazy" />
 </p>
 
 It's tempting, a nice abstraction. A clean pattern "just in case." A factory of factories, because
@@ -273,7 +273,7 @@ real, you'll refactor. And it'll be easier, because the code stayed simple.
 
 <p style="text-align: center;">
   <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/coincidence.webp"
-    alt="Coincidence" style="max-width: 100%;" loading="lazy" />
+    alt="Coincidence" width="300" height="150" style="max-width: 100%;" loading="lazy" />
 </p>
 
 Never. The rule is simple: if you created feature A and now feature B is buggy — no coincidence.
@@ -309,8 +309,8 @@ uninterrupted blocks of focus. Every poorly placed meeting breaks that flow and 
 than its stated duration. And remember:
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/meeting-email.jpg"
-    alt="Tell me again why this meeting couldn't have been just an email?"
+  <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/meeting-email.webp"
+    alt="Tell me again why this meeting couldn't have been just an email?" width="380" height="379"
     style="max-width: 100%;" loading="lazy" />
 </p>
 
@@ -327,8 +327,8 @@ solve said problem, and explain in detail what's wrong. It'll seem like magic, b
 solution appears just by stating the problem out loud. Yes, like in 99% of House M.D. episodes.
 
 <figure style="text-align: center;">
-<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/rubber-ducky.jpg"
-  alt="Rubber ducky" style="max-width: 100%;" loading="lazy" />
+<img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/rubber-ducky.webp"
+  alt="Rubber ducky" width="300" height="223" style="max-width: 100%;" loading="lazy" />
 <figcaption>Two excellent examples of rubber duckies.</figcaption>
 </figure>
 
@@ -352,7 +352,7 @@ who understands the problem. Delegating without understanding isn't efficiency, 
 
 <p style="text-align: center;">
   <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/ai-learning.webp"
-    alt="Learn to code vs learn to write prompt" style="max-width: 100%;" loading="lazy" />
+    alt="Learn to code vs learn to write prompt" width="460" height="685" style="max-width: 100%;" loading="lazy" />
 </p>
 
 That said, learning doesn't mean chasing everything. Every week a new JavaScript framework, every
@@ -373,7 +373,7 @@ save you from learning burnout.
 
 <p style="text-align: center;">
   <img src="/assets/images/posts/ce-que-le-metier-de-developpeur-ma-appris/relax.webp"
-    alt="David Good" style="max-width: 100%;" loading="lazy" />
+    alt="David Good" width="360" height="203" style="max-width: 100%;" loading="lazy" />
   <br><em>Not too much though</em>
 </p>
 

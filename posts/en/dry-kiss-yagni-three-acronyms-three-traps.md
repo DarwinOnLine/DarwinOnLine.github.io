@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/hero.webp"
-  alt="A three-headed Cerberus with heads labeled DRY, KISS and YAGNI, each barking in a different direction" style="max-width: min(512px, 100%);" loading="eager" />
+  alt="A three-headed Cerberus with heads labeled DRY, KISS and YAGNI, each barking in a different direction" width="1080" height="1080" style="max-width: min(512px, 100%);" loading="eager" />
 </figure>
 
 You've already run into them: in a book, in class, somewhere in a code review. `DRY`, `KISS`, `YAGNI`, three acronyms
@@ -40,7 +40,7 @@ Except you already have 17 recipes with béchamel and you carefully copied your 
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/bechamel.webp"
-  alt="Bart Simpson at the chalkboard, writing 'le_recette_de_bechamel()' over and over" style="max-width: 100%;" loading="lazy" />
+  alt="Bart Simpson at the chalkboard, writing 'le_recette_de_bechamel()' over and over" width="1000" height="755" style="max-width: 100%;" loading="lazy" />
 <figcaption>You, copying out your béchamel for the 17th time</figcaption>
 </figure>
 
@@ -143,7 +143,7 @@ First, let's get this out of the way:
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/kiss-band.webp"
-  alt="The band KISS" style="max-width: 100%;" loading="lazy" />
+  alt="The band KISS" width="275" height="183" style="max-width: 100%;" loading="lazy" />
 <figcaption>Wrong KISS, buddy</figcaption>
 </figure>
 
@@ -323,7 +323,7 @@ $content = exportCsv($rows);
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/skeletton.webp"
-  alt="A skeleton sitting at a desk, having waited so long there's nothing left but bones" style="max-width: 100%;" loading="lazy" />
+  alt="A skeleton sitting at a desk, having waited so long there's nothing left but bones" width="500" height="609" style="max-width: 100%;" loading="lazy" />
 <figcaption>My XmlExporter, still waiting for the day we'll need it</figcaption>
 </figure>
 
@@ -380,7 +380,7 @@ Except they don't all pull with the same force.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/dry-kiss-yagni-trois-acronymes-trois-pieges/triangle.svg"
-  alt="Triangle of DRY, KISS, YAGNI: DRY at the top, away from KISS and YAGNI which sit close together. Two long, hot edges, one short, cold edge between KISS and YAGNI."
+  alt="Triangle of DRY, KISS, YAGNI: DRY at the top, away from KISS and YAGNI which sit close together. Two long, hot edges, one short, cold edge between KISS and YAGNI." width="400" height="500"
   style="width: 100%; max-width: 480px; height: auto;" loading="lazy" />
 <figcaption>Two scorching edges, one lukewarm. The triangle isn't equilateral.</figcaption>
 </figure>

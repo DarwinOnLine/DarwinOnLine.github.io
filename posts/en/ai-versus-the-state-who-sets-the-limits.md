@@ -4,7 +4,7 @@
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/hero.webp"
-  alt="Top-down view of a chessboard: on one side white pieces shaped like microchips (AI), on the other dark pieces topped with institutional domes (the State), facing off with a red accent in the center"
+  alt="Top-down view of a chessboard: on one side white pieces shaped like microchips (AI), on the other dark pieces topped with institutional domes (the State), facing off with a red accent in the center" width="1024" height="1024"
   style="max-width: min(512px, 100%);" loading="eager" />
 </figure>
 
@@ -29,7 +29,7 @@ blur that bothers them.
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/liar.webp"
-  alt="Anakin and Padmé four-panel meme: we're just analyzing the drone footage, for intelligence, and the awkward silence that follows" style="max-width: 100%;" loading="lazy" />
+  alt="Anakin and Padmé four-panel meme: we're just analyzing the drone footage, for intelligence, and the awkward silence that follows" width="491" height="495" style="max-width: 100%;" loading="lazy" />
 <figcaption>"Just intelligence," they said.</figcaption>
 </figure>
 
@@ -68,7 +68,7 @@ documented nothing of the sort: it just signed, fast, and accepted the terms. No
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/pika.webp"
-  alt="Surprised Pikachu meme: Anthropic publicly documents how its own models can be misused, then gets blacklisted" style="max-width: 100%;" loading="lazy" />
+  alt="Surprised Pikachu meme: Anthropic publicly documents how its own models can be misused, then gets blacklisted" width="491" height="429" style="max-width: 100%;" loading="lazy" />
 <figcaption>Confession made, not forgiven at all.</figcaption>
 </figure>
 
@@ -84,7 +84,7 @@ American company harder than an AI from Beijing. "National security," they tell 
 
 <figure style="text-align: center;">
   <img src="/assets/images/posts/ia-contre-etat-qui-fixe-les-limites/pam.webp"
-  alt="'They're the same picture' meme: two photos labeled 'OpenAI's red lines' and 'Anthropic's red lines', Pam insists they're the same picture" style="max-width: 100%;" loading="lazy" />
+  alt="'They're the same picture' meme: two photos labeled 'OpenAI's red lines' and 'Anthropic's red lines', Pam insists they're the same picture" width="491" height="552" style="max-width: 100%;" loading="lazy" />
 <figcaption>Well... except for the Trump administration.</figcaption>
 </figure>
 

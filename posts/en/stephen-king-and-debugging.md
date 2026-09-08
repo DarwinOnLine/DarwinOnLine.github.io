@@ -3,8 +3,8 @@
 *Or how "On Writing: A Memoir of the Craft" made me a better bug hunter*
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/king-matrix.jpg"
-  alt="King in the Matrix" style="max-width: 100%;" loading="eager" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/king-matrix.webp"
+  alt="King in the Matrix" width="1020" height="560" style="max-width: 100%;" loading="eager" />
 </figure>
 
 Stephen King is an important author to me. I discovered him in high school, during a French class on the death penalty. The teacher had us read chapter 1 of [*The Green Mile*](https://en.wikipedia.org/wiki/The_Green_Mile_(novel)), I read the first chapter and devoured the rest of the book. Since then, I've gone through King after King, the classics, the obscure ones, I know what a Ka-Tet is and the number 19 always has a special resonance for me.
@@ -24,8 +24,8 @@ In debugging, adverbs are called `printf`, or `console.log`, or `System.out.prin
 And I'm not talking about the surgical `printf`, placed at a precise spot to confirm a hypothesis. No, I mean the other kind. The `printf("here")`, the `puts("hello")`, the one from hell that you sprinkle everywhere because you don't understand what's happening, as if the terminal would eventually crack and confess.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/pistolero-and-bugs.png"
-  alt="Roland Deschain facing the Dark Tower surrounded by bugs" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/pistolero-and-bugs.webp"
+  alt="Roland Deschain facing the Dark Tower surrounded by bugs" width="810" height="600" style="max-width: 100%;" loading="lazy" />
 <figcaption>The dev, the Tower of perfect code, and lordly debugging.
 <br/>Roland Deschain, <em>The Dark Tower</em></figcaption>
 </figure>
@@ -41,8 +41,8 @@ In software, the [*darlings*](https://ideonexus.com/2011/02/28/kill-your-darling
 are those pieces of code you're proud of. That elegant little algorithm. That abstraction that took you a whole day. That factory of factories you lovingly crafted. When a bug hides in their vicinity, your brain does something very human: it looks away. "The problem can't be there, that's my best code."
 
 <p style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/kill-your-darlings.jpg"
-    alt="Oh yes it can." style="max-width: min(300px, 100%);" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/kill-your-darlings.webp"
+    alt="Oh yes it can." width="1024" height="1024" style="max-width: min(300px, 100%);" loading="lazy" />
 </p>
 
 [Confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias) is the developer's worst enemy in debugging. You look for evidence that your code is innocent, not evidence that it's guilty. Result: you spend three hours suspecting a third-party library, a network issue, the lunar cycle, the government... before sheepishly returning to your beautiful abstraction and discovering it had been mishandling an edge case all along. Remember, [there are no coincidences](/en/blog/what-being-a-developer-has-taught-me#there-are-no-coincidences), and the random variable is usually you.
@@ -70,8 +70,8 @@ Debugging follows exactly the same rhythm.
 a shared debug PR with a colleague, a message on the team channel. Explaining the problem to someone else often means solving it. King knows this: rewriting is not an admission of weakness, it's the process.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/dark-tower-door.jpg"
-  alt="Jake Chambers in front of the door" style="max-width: min(300px, 100%);" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/dark-tower-door.webp"
+  alt="Jake Chambers in front of the door" width="574" height="885" style="max-width: min(300px, 100%);" loading="lazy" />
 <figcaption>Sometimes, the answer is on the other side of the door.
 <br/>Jake Chambers, <em>The Dark Tower</em></figcaption>
 </figure>
@@ -87,8 +87,8 @@ A `NullPointerException` with a 40-line stack trace? Almost reassuring. You know
 But the silent bug — the one that throws no exception, crashes no test, that corrupts your data quietly for three weeks before someone notices the amounts don't add up anymore — that one is your Pennywise. It's in the sewers of your codebase, and it's waiting.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/pennywise.png"
-  alt="Pennywise — It" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/pennywise.webp"
+  alt="Pennywise — It" width="500" height="296" style="max-width: 100%;" loading="lazy" />
 <figcaption>Filth.
 <br/>Pennywise, <em>It</em></figcaption>
 </figure>
@@ -110,8 +110,8 @@ I've seen (and done) this mistake too many times: faced with a bug, rewriting an
 
 <figure style="text-align: center;">
 <figcaption>Dev: "I'll just rewrite the whole module, it'll be faster."</figcaption>
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/pet-sematary.jpg"
-  alt="Sometimes, dead is better — Jud Crandall, Pet Sematary" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/pet-sematary.webp"
+  alt="Sometimes, dead is better — Jud Crandall, Pet Sematary" width="500" height="315" style="max-width: 100%;" loading="lazy" />
 <figcaption>Jud Crandall, <em>Pet Sematary</em>. He knew.</figcaption>
 </figure>
 
@@ -124,8 +124,8 @@ The paralysis of the unknown bug.
 You stare at the ticket. You stare at the code. You stare at the ticket again. You go get a coffee. You re-read the ticket hoping the hidden meaning will reveal itself, like a [Magic Eye](https://en.wikipedia.org/wiki/Autostereogram) for developers.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/all-work-no-play.png"
-  alt="All work and no play makes Jack a dull boy — The Shining" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/all-work-no-play.webp"
+  alt="All work and no play makes Jack a dull boy — The Shining" width="1200" height="675" style="max-width: 100%;" loading="lazy" />
 <figcaption>POV: you're re-reading the ticket for the 19<sup>th</sup> time.
 <br/>Jack Torrance, <em>The Shining</em></figcaption>
 </figure>
@@ -153,8 +153,8 @@ A good bug fix is **surgical**. It changes the bare minimum needed to solve the 
 The first draft of the fix is rarely the right one. Remove 10%.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/annie-wilkes.jpg"
-  alt="Annie Wilkes reading the manuscript — Misery" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/annie-wilkes.webp"
+  alt="Annie Wilkes reading the manuscript — Misery" width="1280" height="720" style="max-width: 100%;" loading="lazy" />
 <figcaption>Your reviewer when the bugfix diff is 400 lines long.
 <br/>Annie Wilkes, <em>Misery</em></figcaption>
 </figure>
@@ -172,6 +172,6 @@ And at a time when AI can generate 200 lines of code in a few seconds, this skil
 Because every bug resolved is another chapter in your own *Memoir of the Craft*. And unlike King's novels, the monster at the end... is always you.
 
 <figure style="text-align: center;">
-  <img src="/assets/images/posts/stephen-king-et-le-debugging/boogeyman.jpg"
-  alt="The Boogeyman" style="max-width: 100%;" loading="lazy" />
+  <img src="/assets/images/posts/stephen-king-et-le-debugging/boogeyman.webp"
+  alt="The Boogeyman" width="540" height="556" style="max-width: 100%;" loading="lazy" />
 </figure>
