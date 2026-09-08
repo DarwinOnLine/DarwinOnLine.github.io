@@ -50,9 +50,24 @@ buildOGPages({
     siteName: 'Darwin On Line',
     languages: LANGUAGES,
     postsDir: POSTS_DIR,
-    defaultImage: 'assets/images/default-og.png',
+    defaultImage: 'assets/images/default-og.jpg',
     rootDir: __dirname,
+    // Mirrors the <head> of index.html: themes/default.css first (styles.css
+    // used to @import it, which serialized the two requests), then the fonts.
+    stylesheets: [
+        'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap',
+        'themes/default.css',
+    ],
     stylesheetPath: 'styles.css',
+    hljsTheme: 'themes/highlight-github-dark.css',
+    preconnect: [
+        'https://fonts.googleapis.com',
+        'https://fonts.gstatic.com',
+        'https://cdn.jsdelivr.net',
+        'https://cdnjs.cloudflare.com',
+    ],
+    // init.js must stay last: deferred scripts run in document order, so it
+    // is guaranteed to see marked and hljs.
     scripts: [
         'https://cdn.jsdelivr.net/npm/marked/marked.min.js',
         'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js',

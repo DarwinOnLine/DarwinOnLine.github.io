@@ -15,7 +15,7 @@ A multilingual static blog powered by [Quarkdown](https://github.com/DarwinOnLin
 ├── index.html              # Main HTML shell
 ├── 404.html                # 404 fallback (same Quarkdown init)
 ├── init.js                 # Quarkdown configuration & custom renderHome
-├── styles.css              # Site-specific styles (imports Quarkdown theme)
+├── styles.css              # Site-specific styles (linked after the theme, not @imported)
 ├── build-og.js             # OG meta pages generator
 ├── build-rss.js            # RSS feed generator
 ├── server.py               # Custom dev server with 404 support
@@ -25,7 +25,8 @@ A multilingual static blog powered by [Quarkdown](https://github.com/DarwinOnLin
 ├── home-fr.md              # French home page
 ├── src/                    # Quarkdown engine (copied from Quarkdown repo)
 ├── themes/
-│   └── default.css         # Quarkdown default theme
+│   ├── default.css         # Quarkdown default theme
+│   └── highlight-github-dark.css  # highlight.js theme (vendored, not CDN)
 ├── posts/
 │   ├── en/
 │   │   ├── index.json      # English articles index
@@ -173,7 +174,37 @@ Edit the `translations` object in `init.js`.
 
 ### Site-specific styles
 
-`styles.css` imports the Quarkdown theme and adds site-specific styles (home header, avatar, social links).
+`styles.css` holds the site-specific styles (home header, avatar, social links).
+It is linked from `<head>` *after* `themes/default.css` rather than `@import`ing
+it: a CSS `@import` is only discovered once the importing file has been parsed,
+which serializes the requests instead of downloading them in parallel.
+
+The same three stylesheets, the web-font `<link>`s and the `preconnect` hints
+must stay in sync across four places, since they all describe the same page:
+`index.html`, `404.html`, and the `stylesheets` / `preconnect` keys of
+`build-og.js` (which generate the HTML actually served on deep URLs).
+
+### Images
+
+- **Inline images** (referenced from a post's Markdown) should be **WebP** —
+  roughly 40-90% smaller than the equivalent JPEG/PNG.
+- **OG images** (the `image` field in `posts/{lang}/index.json`) must stay
+  **JPEG or PNG**: several social crawlers still handle WebP poorly. When the
+  same picture is used both ways, keep the JPEG for OG and add a `.webp`
+  sibling for the inline `<img>`.
+- Always set `width` and `height` on `<img>` so the browser can reserve the
+  space before the file arrives.
+- The first image of a post is the LCP candidate: leave it `loading="eager"`
+  (Quarkdown also gives it `fetchpriority="high"`), everything else is
+  lazy-loaded automatically.
+
+```bash
+# Convert one image (shrink-only above 1400px, quality 82)
+magick in.jpg -resize '1400x1400>' -quality 82 -define webp:method=6 out.webp
+
+# Animated GIF -> animated WebP (-coalesce rebuilds full frames from the deltas)
+magick in.gif -coalesce -quality 60 -define webp:method=6 out.webp
+```
 
 ## Deployment
 

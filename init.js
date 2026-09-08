@@ -6,7 +6,7 @@
         baseUrl: 'https://darwinonline.github.io',
         languages: ['fr', 'en'],
         defaultLanguage: 'fr',
-        defaultImage: 'assets/images/default-og.png',
+        defaultImage: 'assets/images/default-og.jpg',
         cursorDot: true,
         starfield404: true,
         feedFileName: 'feed.xml',
