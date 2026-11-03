@@ -5,13 +5,24 @@
     <link>https://darwinonline.github.io/fr</link>
     <description>Blog personnel de Darwin - Développement, Tech et Réflexions</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Sep 2026 10:14:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 03 Nov 2026 14:55:48 GMT</lastBuildDate>
     <atom:link href="https://darwinonline.github.io/fr/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://darwinonline.github.io/assets/images/default-og.jpg</url>
       <title>Darwin On Line (FR)</title>
       <link>https://darwinonline.github.io/fr</link>
     </image>
+    <item>
+      <title>Je ne code plus, je tranche</title>
+      <link>https://darwinonline.github.io/fr/blog/je-ne-code-plus-je-tranche</link>
+      <guid isPermaLink="true">https://darwinonline.github.io/fr/blog/je-ne-code-plus-je-tranche</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Orchestrer des agents IA, c&apos;est surtout décider : le goulot, c&apos;est moi. Worktrees, skills, convois, doc comme base de connaissance, et ce que ça me coûte.</description>
+      <category>Carrière</category>
+      <category>Craft</category>
+      <category>IA</category>
+      <enclosure url="https://darwinonline.github.io/assets/images/posts/je-ne-code-plus-je-tranche/hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Lignes rouges</title>
       <link>https://darwinonline.github.io/fr/blog/ia-contre-etat-qui-fixe-les-limites</link>

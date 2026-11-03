@@ -106,5 +106,14 @@
     "i18nSlugs": { "en": "ai-versus-the-state-who-sets-the-limits" },
     "tags": ["IA", "Société"],
     "image": "assets/images/posts/ia-contre-etat-qui-fixe-les-limites/hero.jpg"
+  },
+  {
+    "slug": "je-ne-code-plus-je-tranche",
+    "title": "Je ne code plus, je tranche",
+    "date": "2026-11-03",
+    "description": "Orchestrer des agents IA, c'est surtout décider : le goulot, c'est moi. Worktrees, skills, convois, doc comme base de connaissance, et ce que ça me coûte.",
+    "i18nSlugs": { "en": "i-dont-code-anymore-i-decide" },
+    "tags": ["Carrière", "Craft", "IA"],
+    "image": "assets/images/posts/je-ne-code-plus-je-tranche/hero.jpg"
   }
 ]
