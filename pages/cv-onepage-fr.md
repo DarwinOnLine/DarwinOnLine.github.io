@@ -57,7 +57,7 @@ Ollama, acculturation).
 - Conception du workflow d'équipe (de la spécification à la revue) et de la chaîne qualité (crochets, CI)
 - Documentation comme source de vérité&nbsp;: cadrage, PRD, décisions tracées
 
-### Développeur full stack senior · Highlight <span class="cv-period">février 2018 - juillet 2026</span>
+### Développeur full stack senior · Highlight <span class="cv-period">février 2018 - août 2026</span>
 
 - Évolution vers un rôle senior&nbsp;: encadrement technique et montée en compétence de l'équipe
 - Co-conception d'un socle applicatif maison (CQRS / Event Sourcing) réutilisé sur plusieurs SaaS

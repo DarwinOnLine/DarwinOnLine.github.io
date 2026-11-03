@@ -67,7 +67,7 @@ d'**orchestrer** : cadrer, découper, arbitrer, vérifier.
 - Suivi du développement et validation fonctionnelle
 - Outillage d'équipe (agents de revue, skills, hooks) versionné et distribué
 
-### Développeur full stack senior · Highlight <span class="cv-period">février 2018 - juillet 2026</span>
+### Développeur full stack senior · Highlight <span class="cv-period">février 2018 - août 2026</span>
 
 [Éditeur clermontois de solutions SaaS](https://highlight.pro/) (produit Storytodoc et applications métier
 sur mesure), qui accompagne aussi les entreprises dans le développement de leur activité et leur

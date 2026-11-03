@@ -67,7 +67,7 @@ SaaS development carried out with AI agents. My day-to-day is no longer producin
 - Development follow-up and functional validation
 - Team tooling (review agents, skills, hooks), versioned and distributed
 
-### Senior full stack developer · Highlight <span class="cv-period">February 2018 - July 2026</span>
+### Senior full stack developer · Highlight <span class="cv-period">February 2018 - August 2026</span>
 
 [SaaS software company based in Clermont-Ferrand](https://highlight.pro/) (Storytodoc product and custom
 business applications), also supporting companies in growing their business and adopting AI.

@@ -57,7 +57,7 @@ enablement).
 - Design of the team workflow (from specification to review) and of the quality chain (hooks, CI)
 - Documentation as the source of truth: scoping, PRD, traced decisions
 
-### Senior full stack developer · Highlight <span class="cv-period">February 2018 - July 2026</span>
+### Senior full stack developer · Highlight <span class="cv-period">February 2018 - August 2026</span>
 
 - Grew into a senior role: technical mentoring and upskilling of the team
 - Co-design of an in-house application foundation (CQRS / Event Sourcing) reused across several SaaS products
