@@ -192,6 +192,9 @@ must stay in sync across four places, since they all describe the same page:
   **JPEG or PNG**: several social crawlers still handle WebP poorly. When the
   same picture is used both ways, keep the JPEG for OG and add a `.webp`
   sibling for the inline `<img>`.
+- The OG image always needs that `.webp` sibling: the blog list shows it as the
+  card background on hover (`--post-bg` in `_renderPostPreview`, styled in
+  `styles.css`). It is only fetched on the first hover.
 - Always set `width` and `height` on `<img>` so the browser can reserve the
   space before the file arrives.
 - The first image of a post is the LCP candidate: leave it `loading="eager"`

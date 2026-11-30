@@ -873,3 +873,39 @@ p.cv-chips {
         padding: 0.08rem 0.5rem;
     }
 }
+
+/* Blog list: hero image fades in behind the card on hover.
+   The image is only applied on :hover, so it is fetched on first hover, not on page load.
+   On leave, background-image is kept until the fade-out ends (allow-discrete). */
+.post-preview {
+    isolation: isolate;
+}
+
+.post-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0;
+    background-position: center;
+    background-size: cover;
+    transition: opacity 0.3s ease, background-image 0s linear 0.3s;
+    transition-behavior: allow-discrete;
+}
+
+.post-preview:hover::before {
+    opacity: 1;
+    background-image:
+        linear-gradient(90deg,
+            color-mix(in srgb, var(--qd-bg) 92%, transparent) 0%,
+            color-mix(in srgb, var(--qd-bg) 75%, transparent) 100%),
+        var(--post-bg, none);
+    transition: opacity 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .post-preview::before,
+    .post-preview:hover::before {
+        transition: none;
+    }
+}

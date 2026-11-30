@@ -188,8 +188,10 @@ export class Quarkdown {
   _renderPostPreview(post, index, startIndex, ctx, tagCounts) {
     const num = String(startIndex + index + 1).padStart(2, '0');
     const tagsHTML = (post.tags || []).map(tag => this._renderTagBadge(tag, ctx, tagCounts[tag] || 0)).join('');
+    // Hover background: the WebP sibling of the OG image (posts ship hero.jpg + hero.webp)
+    const bg = post.image ? ` --post-bg: url('/${encodeURI(post.image.replace(/\.(jpe?g|png)$/i, '.webp'))}');` : '';
     return `
-      <article class="post-preview" onclick="event.preventDefault(); window._quarkdown.navigateTo('/${ctx.lang}/blog/${post.slug}')" style="cursor:pointer;">
+      <article class="post-preview" onclick="event.preventDefault(); window._quarkdown.navigateTo('/${ctx.lang}/blog/${post.slug}')" style="cursor:pointer;${bg}">
         <div class="post-number">${num}</div>
         <h2>${esc(post.title)}</h2>
         <p class="post-meta">${ctx.formatDate(post.date)}</p>
