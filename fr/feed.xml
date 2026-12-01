@@ -5,13 +5,24 @@
     <link>https://darwinonline.github.io/fr</link>
     <description>Blog personnel de Darwin - Développement, Tech et Réflexions</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 19 Nov 2026 11:13:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:56:44 GMT</lastBuildDate>
     <atom:link href="https://darwinonline.github.io/fr/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://darwinonline.github.io/assets/images/default-og.jpg</url>
       <title>Darwin On Line (FR)</title>
       <link>https://darwinonline.github.io/fr</link>
     </image>
+    <item>
+      <title>Qui tient le manche ?</title>
+      <link>https://darwinonline.github.io/fr/blog/qui-tient-le-manche</link>
+      <guid isPermaLink="true">https://darwinonline.github.io/fr/blog/qui-tient-le-manche</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Un trognon de pomme, un centre antipoison réveillé à 3 heures du matin, et une IA qui avait raison. On lui a confié la tâche, et le jugement avec : mon avis sur qui doit tenir le manche.</description>
+      <category>IA</category>
+      <category>Société</category>
+      <category>Réflexions</category>
+      <enclosure url="https://darwinonline.github.io/assets/images/posts/qui-tient-le-manche/hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Je ne code plus, je tranche</title>
       <link>https://darwinonline.github.io/fr/blog/je-ne-code-plus-je-tranche</link>

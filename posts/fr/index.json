@@ -115,5 +115,14 @@
     "i18nSlugs": { "en": "i-dont-code-anymore-i-decide" },
     "tags": ["Carrière", "Craft", "IA"],
     "image": "assets/images/posts/je-ne-code-plus-je-tranche/hero.jpg"
+  },
+  {
+    "slug": "qui-tient-le-manche",
+    "title": "Qui tient le manche ?",
+    "date": "2026-12-01",
+    "description": "Un trognon de pomme, un centre antipoison réveillé à 3 heures du matin, et une IA qui avait raison. On lui a confié la tâche, et le jugement avec : mon avis sur qui doit tenir le manche.",
+    "i18nSlugs": { "en": "whos-flying-the-plane" },
+    "tags": ["IA", "Société", "Réflexions"],
+    "image": "assets/images/posts/qui-tient-le-manche/hero.jpg"
   }
 ]

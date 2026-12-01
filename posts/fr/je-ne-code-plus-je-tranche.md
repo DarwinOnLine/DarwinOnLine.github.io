@@ -2,8 +2,6 @@
 
 *Ou comment mon métier a changé de nom sans changer de titre.*
 
-> Ce blog est personnel : j'y partage ma façon de travailler et ma vision du métier. Ce que j'écris ici n'engage que moi, et en rien mon employeur.
-
 <figure style="text-align: center;">
   <img src="/assets/images/posts/je-ne-code-plus-je-tranche/hero.webp"
   alt="La Cité de la peur : « Chérie, ça va trancher » (capture du film d'Alain Berbérian, 1994)" width="800" height="353" style="max-width: 100%;" loading="eager" />
@@ -12,6 +10,8 @@
 Ces derniers mois, j'ai pas trop pris le temps d'écrire ici. Sur le papier, mon intitulé reste **Développeur**. Le même donc, mais sacré nom d'une pipe, j'ai jamais eu autant l'impression de faire un métier aussi différent. Je ne code plus, ou quasi plus. Je tranche.
 
 Alors, **Bismillah c'est les ténèbres** comme on dit aujourd'hui ? Du tout.
+
+> **Disclaimer** : ce blog est personnel : j'y partage ma façon de travailler et ma vision du métier. Ce que j'écris ici n'engage que moi, et en rien mon employeur.
 
 Avant : j'ouvrais mon éditeur, je codais, je testais (oui oui les tests écrits avant mais t'as compris), je commitais, je poussais.
 

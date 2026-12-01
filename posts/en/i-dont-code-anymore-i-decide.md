@@ -2,8 +2,6 @@
 
 *Or how my job changed its name without changing its title.*
 
-> This blog is personal: I share my way of working and my view of the craft. What I write here is my own opinion and does not represent my employer.
-
 <figure style="text-align: center;">
   <img src="/assets/images/posts/je-ne-code-plus-je-tranche/hero.webp"
   alt="La Cité de la peur: « Chérie, ça va trancher » (still from Alain Berbérian's 1994 film)" width="800" height="353" style="max-width: 100%;" loading="eager" />
@@ -12,6 +10,8 @@
 These past months, I haven't had much time to write here. On paper, my title is still **Developer**. Same title, then, and yet I've never felt like I was doing such a different job. I barely code anymore. I decide.
 
 So, **doom and gloom**, as the kids say? Not at all.
+
+> **Disclaimer**: this blog is personal: I share my way of working and my view of the craft. What I write here is my own opinion and does not represent my employer.
 
 Before: I opened my editor, I coded, I tested (yes yes, tests written first, you get the idea), I committed, I pushed.
 

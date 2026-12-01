@@ -115,5 +115,14 @@
     "i18nSlugs": { "fr": "je-ne-code-plus-je-tranche" },
     "tags": ["Career", "Craft", "AI"],
     "image": "assets/images/posts/je-ne-code-plus-je-tranche/hero.jpg"
+  },
+  {
+    "slug": "whos-flying-the-plane",
+    "title": "Who's Flying the Plane?",
+    "date": "2026-12-01",
+    "description": "An apple core, a poison control centre woken at 3 a.m., and an AI that was right. We handed it the task, and the judgment along with it: my take on who should be flying the plane.",
+    "i18nSlugs": { "fr": "qui-tient-le-manche" },
+    "tags": ["AI", "Society", "Reflections"],
+    "image": "assets/images/posts/qui-tient-le-manche/hero.jpg"
   }
 ]

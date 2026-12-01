@@ -5,13 +5,24 @@
     <link>https://darwinonline.github.io/en</link>
     <description>Darwin&apos;s personal blog - Development, Tech and Thoughts</description>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 11:13:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:56:44 GMT</lastBuildDate>
     <atom:link href="https://darwinonline.github.io/en/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://darwinonline.github.io/assets/images/default-og.jpg</url>
       <title>Darwin On Line (EN)</title>
       <link>https://darwinonline.github.io/en</link>
     </image>
+    <item>
+      <title>Who&apos;s Flying the Plane?</title>
+      <link>https://darwinonline.github.io/en/blog/whos-flying-the-plane</link>
+      <guid isPermaLink="true">https://darwinonline.github.io/en/blog/whos-flying-the-plane</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>An apple core, a poison control centre woken at 3 a.m., and an AI that was right. We handed it the task, and the judgment along with it: my take on who should be flying the plane.</description>
+      <category>AI</category>
+      <category>Society</category>
+      <category>Reflections</category>
+      <enclosure url="https://darwinonline.github.io/assets/images/posts/qui-tient-le-manche/hero.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>I Don&apos;t Code Anymore, I Decide</title>
       <link>https://darwinonline.github.io/en/blog/i-dont-code-anymore-i-decide</link>
