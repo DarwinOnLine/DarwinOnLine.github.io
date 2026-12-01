@@ -75,6 +75,18 @@ buildOGPages({
         'init.js',
     ],
     pages: {
+        projects: {
+            meta: {
+                fr: {
+                    title: 'Projets',
+                    description: 'Les side projects de Matthieu Poignant : jeux, expériences WebGL et autres bricolages, à essayer dans le navigateur.',
+                },
+                en: {
+                    title: 'Projects',
+                    description: 'Matthieu Poignant\'s side projects: games, WebGL experiments and other tinkering, to try right in the browser.',
+                },
+            },
+        },
         cv: {
             meta: {
                 fr: {

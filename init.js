@@ -17,6 +17,20 @@
         // to avoid a lone card on the last row.
         postsPerPage: 9,
         pages: {
+            projects: {
+                meta: {
+                    fr: {
+                        title: 'Projets',
+                        description: 'Les side projects de Matthieu Poignant : jeux, expériences WebGL et autres bricolages, à essayer dans le navigateur.',
+                        navLabel: 'Projets',
+                    },
+                    en: {
+                        title: 'Projects',
+                        description: 'Matthieu Poignant\'s side projects: games, WebGL experiments and other tinkering, to try right in the browser.',
+                        navLabel: 'Projects',
+                    },
+                },
+            },
             cv: {
                 meta: {
                     fr: {

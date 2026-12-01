@@ -909,3 +909,152 @@ p.cv-chips {
         transition: none;
     }
 }
+
+/* ===================== SIDE PROJECTS ===================== */
+
+/* Same brutalist grid as the blog list (gap 0, 2px borders, tilt on hover),
+   3 columns for the 3x3 batches rendered by projects.js. */
+.post-content h1.projects-title {
+    font-size: 3.5rem;
+    letter-spacing: -2px;
+    line-height: 1;
+    margin: 0.5rem 0 1.5rem;
+}
+
+.projects-title .dot {
+    color: var(--qd-accent);
+    text-shadow: 0 0 10px color-mix(in srgb, var(--qd-accent) 50%, transparent);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-top: 2rem;
+}
+
+.projects-grid .project-card {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid var(--qd-border);
+    color: var(--qd-text);
+    font-weight: 400;
+    text-decoration: none;
+    position: relative;
+}
+
+.projects-grid .project-card:hover {
+    background: none;
+    color: var(--qd-text);
+    border-color: var(--qd-accent);
+    z-index: 1;
+    transform: rotate(-0.5deg);
+    box-shadow: 0 0 20px color-mix(in srgb, var(--qd-accent) 8%, transparent);
+}
+
+.project-shot {
+    overflow: hidden;
+    border-bottom: 2px solid var(--qd-border);
+}
+
+.projects-grid .project-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border: 0;
+    transition: transform 0.4s ease;
+}
+
+.projects-grid .project-card:hover .project-shot img {
+    transform: scale(1.04);
+}
+
+.project-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.2rem;
+}
+
+.projects-grid .project-meta {
+    margin: 0 0 0.5rem;
+    color: var(--qd-muted);
+    font-family: var(--qd-font-mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.project-meta span {
+    white-space: nowrap;
+}
+
+.project-meta::before {
+    content: '// ';
+    color: color-mix(in srgb, var(--qd-accent) 40%, transparent);
+}
+
+.projects-grid .project-card h2 {
+    margin: 0 0 0.6rem;
+    padding: 0;
+    border: 0;
+    font-family: var(--qd-font);
+    font-size: 1.2rem;
+    letter-spacing: -0.5px;
+}
+
+.projects-grid .project-card h2::before {
+    content: none;
+}
+
+.projects-grid .project-description {
+    flex: 1;
+    margin: 0 0 1rem;
+    color: var(--qd-muted);
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.project-cta {
+    color: var(--qd-accent);
+    font-family: var(--qd-font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.projects-sentinel {
+    height: 1px;
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .post-content h1.projects-title {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .projects-grid .project-shot img {
+        transition: none;
+    }
+
+    .projects-grid .project-card:hover,
+    .projects-grid .project-card:hover .project-shot img {
+        transform: none;
+    }
+}

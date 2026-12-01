@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "riddle-waddle",
+    "name": "Riddle Waddle",
+    "date": "2026-11",
+    "url": "https://riddle-waddle.vercel.app",
+    "image": "assets/images/projects/riddle-waddle.webp",
+    "stack": ["React", "TypeScript", "PWA"],
+    "description": {
+      "fr": "Un jeu de programmation pour les jeunes et les moins jeunes\u00a0: on empile des blocs pour guider un manchot sur une grille, ramasser les poissons et rejoindre l'arrivée. 180\u00a0niveaux en 9\u00a0mondes, des flèches jusqu'aux fonctions, un éditeur de niveaux, et ça tourne hors-ligne. Inspiré de TuxBot, en mieux (avis parfaitement objectif\u00a0: le mien).",
+      "en": "A programming game for the young and the not-so-young: stack blocks to guide a penguin across a grid, grab the fish and reach the goal. 180 levels in 9 worlds, from arrows all the way to functions, a level designer, and it runs offline. Inspired by TuxBot, only better (a perfectly objective opinion: mine)."
+    }
+  },
+  {
+    "slug": "forest-immersive",
+    "name": "Forest Immersive",
+    "date": "2026-03",
+    "url": "https://forest-immersive.vercel.app",
+    "image": "assets/images/projects/forest-immersive.webp",
+    "stack": ["Three.js", "WebGL", "Web Audio"],
+    "description": {
+      "fr": "Une balade WebGL dans une forêt abstraite qui pulse au rythme de «\u00a0Wilding\u00a0», de Jon Hopkins. Mode d'emploi\u00a0: casque sur les oreilles, lumière éteinte, et tu te laisses porter.",
+      "en": "A WebGL drift through an abstract forest that pulses to Jon Hopkins' \u201cWilding\u201d. Instructions: headphones on, lights off, and let it carry you."
+    }
+  },
+  {
+    "slug": "antichess",
+    "name": "Antichess",
+    "date": "2025-12",
+    "url": "https://antichess-training.vercel.app",
+    "image": "assets/images/projects/antichess.webp",
+    "stack": ["React", "TypeScript", "Vite"],
+    "description": {
+      "fr": "Les échecs à l'envers\u00a0: pour gagner, il faut perdre toutes ses pièces, et les prises sont obligatoires. Enfin un endroit où ton talent pour perdre aux échecs devient utile.",
+      "en": "Chess, upside down: to win, you have to lose all your pieces, and captures are mandatory. Finally, a place where your talent for losing at chess pays off."
+    }
+  }
+]

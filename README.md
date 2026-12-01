@@ -23,6 +23,10 @@ A multilingual static blog powered by [Quarkdown](https://github.com/DarwinOnLin
 │   └── pre-commit          # Git hook (builds OG pages & RSS feeds)
 ├── home-en.md              # English home page
 ├── home-fr.md              # French home page
+├── projects.js             # Side projects grid renderer (infinite scroll, batches of 9)
+├── pages/                  # Static pages: CV, side projects ({slug}-{lang}.md)
+├── projects/
+│   └── index.json          # Side projects data (shared by both languages)
 ├── src/                    # Quarkdown engine (copied from Quarkdown repo)
 ├── themes/
 │   ├── default.css         # Quarkdown default theme
@@ -61,6 +65,41 @@ Edit `posts/{lang}/index.json`:
 ```
 
 The `i18nSlugs` field maps each translated language to its corresponding slug.
+
+## Adding a Side Project
+
+The `/projects` page lists the entries of `projects/index.json`, newest first (sorted on `date`),
+9 at a time: the next 9 load when the reader scrolls to the bottom of the grid.
+
+1. Screenshot the project **in action** (a menu or loading screen makes a weak thumbnail), then
+   convert it to an 800x500 WebP in `assets/images/projects/`. Any 16:10 capture works, e.g. with
+   the Chromium that Playwright caches:
+
+```bash
+~/.cache/ms-playwright/chromium-*/chrome-linux64/chrome --headless=new --hide-scrollbars \
+  --window-size=1280,800 --virtual-time-budget=8000 --screenshot=shot.png https://my-project.vercel.app/
+magick shot.png -resize 800x500 -quality 82 -define webp:method=6 assets/images/projects/my-project.webp
+```
+
+2. Add an entry to `projects/index.json`:
+
+```json
+{
+  "slug": "my-project",
+  "name": "My Project",
+  "date": "2026-12",
+  "url": "https://my-project.vercel.app",
+  "image": "assets/images/projects/my-project.webp",
+  "stack": ["React", "TypeScript"],
+  "description": {
+    "fr": "Texte français (espaces insécables   avant : ; ! ? et dans « »)",
+    "en": "English text"
+  }
+}
+```
+
+Static pages skip Quarkdown's automatic French spacing (it only runs on posts), so write the
+no-break spaces yourself in the `fr` text.
 
 ## Local Development
 
