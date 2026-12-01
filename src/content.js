@@ -101,6 +101,24 @@ export class ContentLoader {
     });
   }
 
+  /**
+   * French typography: turn the plain space inside « » and before : ; ! ?
+   * into a no-break space, so the line never breaks between them.
+   * Runs on text nodes only, skipping code.
+   */
+  frenchSpacing(container) {
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.parentElement.closest('pre, code, script, style')
+        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT,
+    });
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      const text = n.nodeValue
+        .replace(/« /g, '« ')
+        .replace(/ ([»:;!?])/g, ' $1');
+      if (text !== n.nodeValue) n.nodeValue = text;
+    }
+  }
+
   /** Generate a table of contents from h2/h3 headings */
   generateTOC(container, label = 'Table of contents') {
     const headings = container.querySelectorAll('h2, h3');

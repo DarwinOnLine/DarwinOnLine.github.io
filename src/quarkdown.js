@@ -564,6 +564,10 @@ export class Quarkdown {
       this.content.highlightCode(this.container);
       this.content.addHeadingAnchors(this.container);
       this.content.lazyLoadImages(this.container);
+      if (this.i18n.currentLang === 'fr') {
+        const postContent = this.container.querySelector('.post-content');
+        if (postContent) this.content.frenchSpacing(postContent);
+      }
 
       // TOC — floating sidebar, only with default template
       if (this.config.toc && !this.config.renderPost) {
