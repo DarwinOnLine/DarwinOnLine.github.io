@@ -65,7 +65,7 @@
         },
         translations: {
             en: {
-                nav: { home: 'Home', blog: 'Blog' },
+                nav: { home: 'Home', blog: 'Blog', menu: 'Menu' },
                 blog: {
                     title: 'Blog',
                     noPosts: 'No posts yet.',
@@ -82,7 +82,7 @@
                 search: { placeholder: 'Search articles...', noResults: 'No results found.' },
             },
             fr: {
-                nav: { home: 'Accueil', blog: 'Blog' },
+                nav: { home: 'Accueil', blog: 'Blog', menu: 'Menu' },
                 blog: {
                     title: 'Blog',
                     noPosts: 'Aucun article pour le moment.',
